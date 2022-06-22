@@ -1,0 +1,1 @@
+# Visual Studio configuration and operational prerequisites
