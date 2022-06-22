@@ -7,7 +7,7 @@
 
 ## &nbsp; &nbsp; Application installation for end-users
 
-&nbsp; &nbsp; Go to the [*repository's main page*](https://github.com/CSharpTeoMan911/Eva) and search for the *Eva.msi* file. Click on the file, and &nbsp; &nbsp; after the file's page is loaded, click the *download* button associated with the file. 
+&nbsp; &nbsp; Go to the [*repository's main page*](https://github.com/CSharpTeoMan911/Eva) and search for the *Eva.msi* file. Click on the file, and after the file's page is loaded, click &nbsp; &nbsp;  the *download* button associated with the file. 
 
 <br>
 <br>
