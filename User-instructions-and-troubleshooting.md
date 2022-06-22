@@ -9,7 +9,7 @@
 
 &nbsp; &nbsp; Go to the [*repository's main page*](https://github.com/CSharpTeoMan911/Eva) and search for the *Eva.msi* file. Click on the file, and after the file's page is loaded, click the *download* 
 <br> 
-&nbsp; &nbsp; button associated with the file. 
+button associated with the file. 
 
 <br>
 <br>
