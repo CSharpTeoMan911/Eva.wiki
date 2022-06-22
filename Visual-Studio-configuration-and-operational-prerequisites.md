@@ -182,7 +182,7 @@
 <br>
 
 
-## &nbsp; &nbsp; [! ! ! NOTE ! ! !] 
+## &nbsp; &nbsp; [ ! ! ! NOTE ! ! ! ] 
 
 <br>
 <br>
