@@ -48,6 +48,189 @@ Click on the file, and after the file's page is loaded, <br> &nbsp; &nbsp; click
 
 <br>
 <br>
+<br>
+<br>
+
+&nbsp; &nbsp; After you have downloaded the installer, open it. A blue window will appear that is saying that, <br>
+&nbsp; &nbsp; Windows Defender SmartScreen prevented opening an unrecognised app in order to protect the PC. <br>
+&nbsp; &nbsp; This happens because the installer and the application do not have any licenses. After the <br>
+&nbsp; &nbsp; aforementioned window appears, press the *More info* button, and then press the *Run anyway* button <br>
+&nbsp; &nbsp; in order to proceed with the installation of the application. 
+
+<br>
+<br>
+
+![2022-06-22 (28)](https://user-images.githubusercontent.com/87245086/175107891-b3451428-064b-4845-9d5e-44fbed2900f1.png)
+
+<br>
+<br>
+
+![2022-06-22 (29)](https://user-images.githubusercontent.com/87245086/175107905-b28bfb8f-9a26-4bbd-9685-f13724ef00d9.png)
+
+<br>
+<br>
+
+![2022-06-22 (30)](https://user-images.githubusercontent.com/87245086/175107918-ae9dc284-fd4e-425a-abd1-6f17190993a0.png)
+
+<br>
+<br>
+<br>
+<br>
+
+## &nbsp; &nbsp; Application troubleshooting
+
+<br>
+<br>
+
+&nbsp; &nbsp; You can find detailed instructions in the application's instruction manual.
+
+<br>
+<br>
+
+![2022-06-22 (31)](https://user-images.githubusercontent.com/87245086/175110173-abfc971a-d58b-4334-94a5-29b2ae5b640d.png)
+
+<br>
+<br>
+
+![2022-06-22 (32)](https://user-images.githubusercontent.com/87245086/175110180-8b5ea498-df27-4d57-b19c-d02b8e5f42ed.png)
+
+<br>
+<br>
+
+![2022-06-22 (33)](https://user-images.githubusercontent.com/87245086/175110188-7fa851fc-ed76-4ce3-9555-00e164c062e9.png)
+
+<br>
+<br>
+<br>
+<br>
+
+
+## &nbsp; &nbsp; Application's startup calibration
+
+<br>
+<br>
+
+&nbsp; &nbsp; In order to calibrate the application's in-proc and online speech recognition system, <br>
+&nbsp; &nbsp; a calibration for each system can be done, optionally. The systems can operate even if they <br>
+&nbsp; &nbsp; are not calibrated. The purpose of the calibration is to ensure a high level of accuracy and <br>
+&nbsp; &nbsp; concurrency of the application's speech recognition and command execution functions.
+
+<br>
+<br>
+<br>
+
+### &nbsp; &nbsp; Wake word speech recognition engine calibration
+
+<br>
+<br>
+
+&nbsp; &nbsp; Go to the search bar and type *Control Panel*. When the control panel is open, <br>
+&nbsp; &nbsp; click the *Ease of Access* button. Then, press *Speech Recognition* button. Then, <br>
+&nbsp; &nbsp; press *Train your computer to better understand you* button. Afterwards follow <br>
+&nbsp; &nbsp; the instructions.
+
+<br>
+<br>
+
+![2022-06-22 (36)](https://user-images.githubusercontent.com/87245086/175113102-d378b3a3-ba6a-48cc-908e-245e49dfbf0f.png)
+
+
+<br>
+<br>
+
+
+![2022-06-22 (37)](https://user-images.githubusercontent.com/87245086/175113121-adfa1720-e239-41ed-bc37-7523d5a6ff08.png)
+
+<br>
+<br>
+
+![2022-06-22 (38)](https://user-images.githubusercontent.com/87245086/175113128-2faaf64e-ae5d-4eea-9253-11bb4629415c.png)
+
+
+<br>
+<br>
+
+
+![2022-06-22 (39)](https://user-images.githubusercontent.com/87245086/175113140-aead4128-110b-449d-abc7-7d659056372e.png)
+
+
+<br>
+<br>
+
+![2022-06-22 (40)](https://user-images.githubusercontent.com/87245086/175113181-9ece759d-25fd-4014-ab26-5eb212e297f7.png)
+
+
+<br>
+<br>
+
+![2022-06-22 (41)](https://user-images.githubusercontent.com/87245086/175113201-7e384a1b-3cab-489f-b923-ec5698bf9c92.png)
+
+
+<br>
+<br>
+
+![2022-06-22 (42)](https://user-images.githubusercontent.com/87245086/175113215-11b68993-0660-4ad4-8483-ff290b49212b.png)
+
+
+<br>
+<br>
+<br>
+<br>
+
+### &nbsp; &nbsp; Online speech recognition engine calibration
+
+<br>
+<br>
+
+&nbsp; &nbsp; Go and type in the search box, *Settings*. Open the settings page, and <br>
+&nbsp; &nbsp; then type in the search box within the settings page *Speech settings*. <br>
+&nbsp; &nbsp; After, this press the *Get started* button and follow the instructions. <br>
+
+<br>
+<br>
+
+![Wiki1](https://user-images.githubusercontent.com/87245086/175116013-c7c3bd00-af9a-4aa8-b9e9-0f99e4d24d57.png)
+
+
+<br>
+<br>
+
+
+![Wiki2](https://user-images.githubusercontent.com/87245086/175116022-f1780a0a-bed8-434a-8a23-26e4a8b78523.png)
+
+
+
+<br>
+<br>
+
+
+
+![2022-06-22 (45)](https://user-images.githubusercontent.com/87245086/175115269-c969f892-49e1-4be7-8ad3-a9f1c573169c.png)
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
