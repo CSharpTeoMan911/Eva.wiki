@@ -99,7 +99,7 @@ In order for Eva to help users multi-task, Eva can *open and close applications*
 <br>
 
 
-# &nbsp; &nbsp; [ ! ! ! NOTE ! ! ! ]
+# &nbsp; [ ! ! ! NOTE ! ! ! ]
 
 <br>
 <br>
