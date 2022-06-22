@@ -182,6 +182,14 @@
 <br>
 
 
+## &nbsp; &nbsp; [! ! ! NOTE ! ! !] 
+
+<br>
+<br>
+
+&nbsp; &nbsp; You must have the .NET version of the compiler within your PC's OS or/and IDE at <br>
+&nbsp; &nbsp; the minimum version v4.8.
+
 
 
 
