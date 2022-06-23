@@ -18,6 +18,6 @@
 
 
 ### [*1. About*](https://github.com/CSharpTeoMan911/Eva/wiki/About)
-### [*2. Visual Studio configuration and operational prerequisites*]()
-### [*3. User instructions and troubleshooting*]
+### [*2. Visual Studio configuration and operational prerequisites*](https://github.com/CSharpTeoMan911/Eva/wiki/User-instructions-and-troubleshooting)
+### [*3. User instructions and troubleshooting*]()
 
