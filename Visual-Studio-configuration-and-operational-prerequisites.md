@@ -51,8 +51,8 @@
 <br>
 
 
-&nbsp; &nbsp; In order to install the the *Microsoft.Windows.SDK.Contracts* package through the built-in package-manager of the IDE with GUI, <br>
-&nbsp; &nbsp; *NuGet Package Manager*, right click on the *References* section of the solution and select *Manage NuGet Packages*.
+&nbsp; &nbsp; In order to install the the *Microsoft.Windows.SDK.Contracts* package through the built-in package-manager of the IDE with <br>
+&nbsp; &nbsp; GUI, *NuGet Package Manager*, right click on the *References* section of the solution and select *Manage NuGet Packages*.
 
 <br>
 <br>
