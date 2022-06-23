@@ -17,7 +17,7 @@
 <br>
 
 
-### *1. About*
-### *2. Visual Studio configuration and operational prerequisites*
-### *3. User instructions and troubleshooting*
+### [*1. About*](https://github.com/CSharpTeoMan911/Eva/wiki/About)
+### [*2. Visual Studio configuration and operational prerequisites*]()
+### [*3. User instructions and troubleshooting*]
 
