@@ -20,5 +20,4 @@
 ### *1. About*
 ### *2. Visual Studio configuration and operational prerequisites*
 ### *3. User instructions and troubleshooting*
-### *4. Developer / Software engineer instructions and troubleshooting*
 
