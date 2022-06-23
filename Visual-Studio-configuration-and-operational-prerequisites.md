@@ -1,4 +1,4 @@
-# Visual Studio configuration and operational prerequisites
+
 
 <br>
 <br>
