@@ -82,7 +82,61 @@ Click on the file, and after the file's page is loaded, <br> &nbsp; &nbsp; click
 <br>
 <br>
 
-&nbsp; &nbsp; You can find detailed instructions in the application's instruction manual.
+
+### &nbsp; &nbsp; Eva cannot hear you
+
+<br>
+<br>
+
+&nbsp; &nbsp; Open *Control Panel* and go to *Ease of Access*. Then select *Speech Recognition*. <br>
+&nbsp; &nbsp; Select *Set up microphone*, choose the type of microphone that you are using, <br>
+&nbsp; &nbsp; and follow the instructions.
+
+<br>
+<br>
+
+![2022-06-24 (1)](https://user-images.githubusercontent.com/87245086/175541539-07b0aadd-0231-46dc-af6e-520e117d4624.png)
+
+
+<br>
+<br>
+
+![2022-06-24 (2)](https://user-images.githubusercontent.com/87245086/175541555-e4982748-b275-4b47-a8bd-e22f474e8b79.png)
+
+
+<br>
+<br>
+
+![2022-06-24 (3)](https://user-images.githubusercontent.com/87245086/175541560-50cdf11f-21f9-41dd-8eae-c421adfd0c69.png)
+
+
+<br>
+<br>
+
+![2022-06-24 (4)](https://user-images.githubusercontent.com/87245086/175541598-b4355f99-dce9-4015-b1f5-3059a9f65857.png)
+
+<br>
+<br>
+
+![2022-06-24 (5)](https://user-images.githubusercontent.com/87245086/175541603-d2b722fc-f4ca-4a0d-aa55-abfd3202d055.png)
+
+
+<br>
+<br>
+
+![2022-06-24](https://user-images.githubusercontent.com/87245086/175541619-3a970498-dec6-4225-9936-8d725ff65985.png)
+
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+&nbsp; &nbsp; You can also find detailed instructions in the application's instruction manual.
 
 <br>
 <br>
