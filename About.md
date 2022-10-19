@@ -5,7 +5,7 @@
 <br>
 
 
-![2022-06-22 (2)](https://user-images.githubusercontent.com/87245086/175053823-6f7cd6d1-e284-4824-84da-12ed416c7ccc.png)
+![Screenshot 2022-10-19 191751](https://user-images.githubusercontent.com/87245086/196772518-8ebf81e4-dfd2-49a9-9b5b-35989112669b.png)
 
 
 <br>
