@@ -40,6 +40,10 @@ In order for Eva to help users multi-task, Eva can *open and close applications*
 
 * File Explorer
 
+* PowerShell
+
+* Command Prompt
+
 * Opera
 
 * Gmail
@@ -65,6 +69,10 @@ In order for Eva to help users multi-task, Eva can *open and close applications*
 * Mozilla Firefox
 
 * Microsoft Paint
+
+* PowerShell
+
+* Command Prompt
 
 * Opera
 
@@ -93,6 +101,8 @@ In order for Eva to help users multi-task, Eva can *open and close applications*
 * Netflix
 
 * E-Bay
+
+* Amazon
 
 <br>
 <br>
