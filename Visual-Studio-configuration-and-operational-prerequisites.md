@@ -195,3 +195,29 @@
 <br>
 <br>
 
+##  &nbsp;&nbsp; Adding the sound effects to the specific build chosen
+
+<br>
+<br>
+
+![2022-10-19 (1)](https://user-images.githubusercontent.com/87245086/196771048-bf83ab19-562b-42dc-91fa-e03635d09ec5.png)
+![2022-10-19](https://user-images.githubusercontent.com/87245086/196771129-1ff19ae0-643c-4a34-a52c-7973c7e6bff0.png)
+
+![2022-10-19 (2)](https://user-images.githubusercontent.com/87245086/196771069-657a2a8f-0f25-4f72-8f9d-0144876e962e.png)
+
+![2022-10-19 (3)](https://user-images.githubusercontent.com/87245086/196771087-0e9080c5-437e-4f38-b084-211a6899541d.png)
+
+![2022-10-19 (4)](https://user-images.githubusercontent.com/87245086/196771108-22366f1e-d89a-44d8-aa8e-13339e1aa538.png)
+![2022-10-19 (5)](https://user-images.githubusercontent.com/87245086/196771114-e74677c3-fcb7-46e1-8448-c00b6db900cf.png)
+![2022-10-19 (6)](https://user-images.githubusercontent.com/87245086/196771121-829dc1d5-812c-4849-b621-ad3caac8530f.png)
+
+<br>
+<br>
+
+&nbsp;&nbsp; This must be done in order for the application to play the sound effects related to the operation 
+
+<br>
+<br>
+<br>
+<br>
+
