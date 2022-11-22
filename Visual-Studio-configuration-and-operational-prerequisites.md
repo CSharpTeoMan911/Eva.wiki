@@ -278,7 +278,7 @@ _______________________________
 <br>
 <br>
 
-### &nbsp;&nbsp; Download the above shown sound files from the repository's main page and add them in the Debug or Release folders respectively.
+### Download the above shown sound files from the repository's main page and add them in the Debug or Release folders respectively.
 
 <br>
 <br>
