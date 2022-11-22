@@ -194,27 +194,91 @@
 <br>
 <br>
 <br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+##  &nbsp;&nbsp; Adding installer projects to Visual Studio
+
+<br>
+<br>
+
+&nbsp;&nbsp; The Visual Studio Installer Projects extension must be installed in order to create installers that allow users to download and install the project on any computer.
+
+<br>
+<br>
+
+ &nbsp;&nbsp; Extension Download Links
+________________________________________
+
+#### &nbsp;&nbsp; [Viusal Studio 2015-2019](https://marketplace.visualstudio.com/items?itemName=VisualStudioClient.MicrosoftVisualStudio2017InstallerProjects)
+
+#### &nbsp;&nbsp; [Viusal Studio 2015-2019](https://marketplace.visualstudio.com/items?itemName=VisualStudioClient.MicrosoftVisualStudio2022InstallerProjects)
+
+
+<br>
+<br>
+<br>
+<br>
+
+&nbsp;&nbsp; Installer Projects Tutorial
+_______________________________
+
+#### &nbsp;&nbsp; [Viusal Studio Installer Projects Tutorial](https://youtu.be/fehVTLNQorQ)
+
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
 
 ##  &nbsp;&nbsp; Adding the sound effects to the specific build chosen
 
 <br>
 <br>
 
-![2022-10-19 (1)](https://user-images.githubusercontent.com/87245086/196771048-bf83ab19-562b-42dc-91fa-e03635d09ec5.png)
-![2022-10-19](https://user-images.githubusercontent.com/87245086/196771129-1ff19ae0-643c-4a34-a52c-7973c7e6bff0.png)
+![Eva_Capture2119493053](https://user-images.githubusercontent.com/87245086/203409186-20a9c713-ecea-483c-af3d-8bc2d57f9dbe.jpg)
+![Eva_Capture910722922](https://user-images.githubusercontent.com/87245086/203409201-c6dac3ae-fced-4259-a6ac-adb557bded94.jpg)
+![Eva_Capture740326901](https://user-images.githubusercontent.com/87245086/203409211-0f3f3c3a-19b8-4903-b65a-26a6ae3e8fdd.jpg)
+![Eva_Capture497670840](https://user-images.githubusercontent.com/87245086/203409218-f3505ee4-2a4d-4fc4-8c1c-a7e15928f750.jpg)
 
-![2022-10-19 (2)](https://user-images.githubusercontent.com/87245086/196771069-657a2a8f-0f25-4f72-8f9d-0144876e962e.png)
+<br>
+<br>
+<br>
+<br>
 
-![2022-10-19 (3)](https://user-images.githubusercontent.com/87245086/196771087-0e9080c5-437e-4f38-b084-211a6899541d.png)
+![Eva_Capture450735734](https://user-images.githubusercontent.com/87245086/203409948-7f405f87-5386-4f93-a5c8-716b2eca902c.jpg)
+![Eva_Capture1661445705](https://user-images.githubusercontent.com/87245086/203409765-5924ea0d-2d5a-4dfd-9bfa-192864e98415.jpg)
+![Eva_Capture666534759](https://user-images.githubusercontent.com/87245086/203409257-e7f54861-819b-467e-9558-db9e8dc39337.jpg)
 
-![2022-10-19 (4)](https://user-images.githubusercontent.com/87245086/196771108-22366f1e-d89a-44d8-aa8e-13339e1aa538.png)
-![2022-10-19 (5)](https://user-images.githubusercontent.com/87245086/196771114-e74677c3-fcb7-46e1-8448-c00b6db900cf.png)
-![2022-10-19 (6)](https://user-images.githubusercontent.com/87245086/196771121-829dc1d5-812c-4849-b621-ad3caac8530f.png)
+<br>
+<br>
+<br>
+<br>
+
+![Eva_Capture450735734](https://user-images.githubusercontent.com/87245086/203410030-363c1735-9068-4891-9777-4115de29900d.jpg)
+![Eva_Capture1153563928](https://user-images.githubusercontent.com/87245086/203409265-cf967289-dc86-4626-8e19-324be46009c1.jpg)
+![Eva_Capture192825185](https://user-images.githubusercontent.com/87245086/203409540-f4f10909-5e51-4753-a7f2-dd99b8c67a82.jpg)
+
 
 <br>
 <br>
 
-&nbsp;&nbsp; This must be done in order for the application to play the sound effects related to the operation 
+### &nbsp;&nbsp; Download the above shown sound files from the repository's main page and add them in the Debug or Release folders respectively.
 
 <br>
 <br>
