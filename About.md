@@ -54,6 +54,8 @@ In order for Eva to help users multi-task, Eva can *open and close applications*
 
 * Microsoft Notepad
 
+* [ MORE ]
+
 <br>
 <br>
 <br>
@@ -81,6 +83,8 @@ In order for Eva to help users multi-task, Eva can *open and close applications*
 * Microsoft Calculator
 
 * Microsoft Notepad
+
+* [ MORE ]
 
 <br>
 <br>
