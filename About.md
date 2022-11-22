@@ -107,6 +107,19 @@ In order for Eva to help users multi-task, Eva can *open and close applications*
 <br>
 <br>
 <br>
+<br>
+<br>
+
+## Extra Functionalities: 
+
+* Taking Screenshots
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
 
 # &nbsp; [ ! ! ! NOTE ! ! ! ]
