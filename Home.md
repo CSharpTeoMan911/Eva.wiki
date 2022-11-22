@@ -1,8 +1,5 @@
-# &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **Welcome to Eva wiki!**
 
-
-
-![Eva_Wiki_Cover_Page](https://user-images.githubusercontent.com/87245086/175046875-5a6cbc91-8326-4d6e-a50b-aba9653bf215.png)
+![Eva Wiki](https://user-images.githubusercontent.com/87245086/203397320-c12a79ae-5fad-425c-b379-f7b2e25243b3.png)
 
 <br>
 <br>
