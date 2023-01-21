@@ -17,7 +17,7 @@
 <br>
 <br>
 
-### &nbsp;&nbsp; Installing the [*Microsoft.Windows.SDK.Contracts*](https://www.nuget.org/packages/Microsoft.Windows.SDK.Contracts/10.0.25145-preview) package
+#### &nbsp;&nbsp; Installing the [*Microsoft.Windows.SDK.Contracts*](https://www.nuget.org/packages/Microsoft.Windows.SDK.Contracts/10.0.25145-preview) package
 
 <br>
 <br>
@@ -160,18 +160,24 @@ ________________________________________________________________________________
 <br>
 
 &nbsp;&nbsp; Go to the [Python official website](https://www.python.org/downloads/) and download python. Go to the folder Debug or Release folder, where<br>
-&nbsp;&nbsp; Eva executable is located and copy the main.py file and the Python virtual environment. The main.py file is located in the directory <br> &nbsp;&nbsp; where the application's solution is located. <br><br>
-&nbsp;&nbsp; In the Python virtual environment where the Eva executable is located, by opening CMD or PowerShell and typing:<br>
-&nbsp;&nbsp; [PATH TO EVA EXECUTABLE]\python.exe -m pip install pocketsphinx <br> <br>
-&nbsp;&nbsp; Example: C:\Users\Teodor` Mihail\source\repos\Eva` 5.0\Eva` 5.0\bin\Debug\python.exe -m pip install pocketsphinx
+&nbsp;&nbsp; Eva executable is located and copy the main.py file and the Python virtual environment. The main.py file <br> 
+&nbsp;&nbsp; is located in the directory where the application's solution is located. 
 
 <br>
 
-![Eva_Capture854489648](https://user-images.githubusercontent.com/87245086/213882518-5254f94b-8c32-4c44-af77-0c4a8b187fbc.jpg)
+![Eva_Capture1992106005](https://user-images.githubusercontent.com/87245086/213883989-48107e85-bf67-45cf-9656-fd1164894cee.jpg)
 
 <br>
 
-![Eva_Capture2003337780](https://user-images.githubusercontent.com/87245086/213882523-a53f1ba4-821d-4a5a-b7f1-58b0d92e4081.jpg)
+![Eva_Capture1508626702](https://user-images.githubusercontent.com/87245086/213883991-1a7fa60c-5139-4e91-83c3-146515595737.jpg)
+
+<br> <br><br>
+
+&nbsp;&nbsp; In the Python virtual environment where the Eva executable is located, by opening CMD or PowerShell and typing:<br> <br>
+&nbsp;&nbsp; *[ PATH TO EVA EXECUTABLE ]\python.exe -m pip install pocketsphinx* <br> <br>
+&nbsp;&nbsp; Example: <br> <br>
+&nbsp;&nbsp; ![image](https://user-images.githubusercontent.com/87245086/213883845-000dd3ba-3dce-4b3b-8b86-94836b1e1936.png)
+
 
 <br>
 
