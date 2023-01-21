@@ -23,6 +23,7 @@
 <br>
 
 #### &nbsp;&nbsp; NuGet Package Manager Installation
+_____________________________________________________
 
 <br>
 <br>
@@ -84,6 +85,7 @@
 <br>
 
 #### &nbsp;&nbsp; Visual Studio Package Manager Installation
+_________________________________________________________________________
 
 <br>
 <br>
@@ -135,60 +137,9 @@
 <br>
 
 #### &nbsp;&nbsp; Migrating the *Microsoft.Windows.SDK.Contracts* package from package-config to package-reference 
+____________________________________________________________________________________________________________________________
 
-<br>
-<br>
-
-#### Go to this [link](https://www.thomasclaudiushuber.com/2019/04/26/calling-windows-10-apis-from-your-wpf-application/) and follow the steps
-
-<br>
-<br>
-<br>
-<br>
-
-## &nbsp;&nbsp; Adding the in-proc (offline) native C# speech recognition library (Windows only)
-
-<br>
-<br>
-
-&nbsp;&nbsp; Right click on the *References* section in the *Solution Explorer* and select <br>
-&nbsp;&nbsp; *Add Reference*. After this, select *Assemblies* and type *System.Speech* in <br>
-&nbsp;&nbsp; the search textbox. Select the *System.Speech* dll and then press ok. <br>
-
-<br>
-<br>
-
-
-![2022-06-24 (19)](https://user-images.githubusercontent.com/87245086/175556327-84164e0d-61d4-4c54-98c6-374a23251e3b.png)
-
-<br>
-<br>
-
-![2022-06-24 (20)](https://user-images.githubusercontent.com/87245086/175556340-8dd02e50-fba4-461b-b347-cefb946bcbf6.png)
-
-<br>
-<br>
-
-![2022-06-24 (21)](https://user-images.githubusercontent.com/87245086/175556347-67ee8c8a-72f8-428a-bccd-c12d7e3df896.png)
-
-<br>
-<br>
-
-
-![2022-06-24 (22)](https://user-images.githubusercontent.com/87245086/175556383-47bba173-1839-4da3-8c80-03ef7490f645.png)
-
-
-<br>
-<br>
-
-![2022-06-24 (23)](https://user-images.githubusercontent.com/87245086/175556394-c16ca8a7-6793-46e1-ae71-3603dbb3e7c2.png)
-
-
-<br>
-<br>
-
-![2022-06-24 (24)](https://user-images.githubusercontent.com/87245086/175556410-8edb19bf-34cd-4836-a9e7-0a818a34bb4e.png)
-
+#### &nbsp;&nbsp; Go to this [link](https://www.thomasclaudiushuber.com/2019/04/26/calling-windows-10-apis-from-your-wpf-application/) and follow the steps
 
 <br>
 <br>
@@ -202,6 +153,38 @@
 <br>
 <br>
 <br>
+
+## &nbsp;&nbsp; Adding the in-proc (offline) speech recognition library
+
+<br>
+<br>
+
+&nbsp;&nbsp; Go to the [Python official website](https://www.python.org/downloads/) and download python. Go to the folder Debug or Release folder, where<br>
+&nbsp;&nbsp; Eva executable is located and copy the Python virtual environment there. <br>
+&nbsp;&nbsp; Afterwards, paste the main.py file. <br>
+
+<br>
+
+![Eva_Capture854489648](https://user-images.githubusercontent.com/87245086/213882518-5254f94b-8c32-4c44-af77-0c4a8b187fbc.jpg)
+
+<br>
+
+![Eva_Capture2003337780](https://user-images.githubusercontent.com/87245086/213882523-a53f1ba4-821d-4a5a-b7f1-58b0d92e4081.jpg)
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+
 
 ##  &nbsp;&nbsp; Adding installer projects to Visual Studio
 
@@ -216,9 +199,9 @@
  &nbsp;&nbsp; Extension Download Links
 ________________________________________
 
-#### &nbsp;&nbsp; [Viusal Studio 2015-2019](https://marketplace.visualstudio.com/items?itemName=VisualStudioClient.MicrosoftVisualStudio2017InstallerProjects)
+#### &nbsp;&nbsp; [Viusal Studio 2017-2019](https://marketplace.visualstudio.com/items?itemName=VisualStudioClient.MicrosoftVisualStudio2017InstallerProjects)
 
-#### &nbsp;&nbsp; [Viusal Studio 2015-2019](https://marketplace.visualstudio.com/items?itemName=VisualStudioClient.MicrosoftVisualStudio2022InstallerProjects)
+#### &nbsp;&nbsp; [Viusal Studio 2022](https://marketplace.visualstudio.com/items?itemName=VisualStudioClient.MicrosoftVisualStudio2022InstallerProjects)
 
 
 <br>
