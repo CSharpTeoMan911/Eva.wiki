@@ -160,8 +160,10 @@ ________________________________________________________________________________
 <br>
 
 &nbsp;&nbsp; Go to the [Python official website](https://www.python.org/downloads/) and download python. Go to the folder Debug or Release folder, where<br>
-&nbsp;&nbsp; Eva executable is located and copy the Python virtual environment there. <br>
-&nbsp;&nbsp; Afterwards, paste the main.py file. <br>
+&nbsp;&nbsp; Eva executable is located and copy the main.py file and the Python virtual environment. The main.py file is located in the directory <br> &nbsp;&nbsp; where the application's solution is located. <br><br>
+&nbsp;&nbsp; In the Python virtual environment where the Eva executable is located, by opening CMD or PowerShell and typing:<br>
+&nbsp;&nbsp; [PATH TO EVA EXECUTABLE]\python.exe -m pip install pocketsphinx <br> <br>
+&nbsp;&nbsp; Example: C:\Users\Teodor` Mihail\source\repos\Eva` 5.0\Eva` 5.0\bin\Debug\python.exe -m pip install pocketsphinx
 
 <br>
 
@@ -170,6 +172,42 @@ ________________________________________________________________________________
 <br>
 
 ![Eva_Capture2003337780](https://user-images.githubusercontent.com/87245086/213882523-a53f1ba4-821d-4a5a-b7f1-58b0d92e4081.jpg)
+
+<br>
+
+![Eva_Capture1484039820](https://user-images.githubusercontent.com/87245086/213883211-3a0cec6a-9f00-4c71-9be9-070b84405862.jpg)
+
+<br>
+
+![Eva_Capture353042219](https://user-images.githubusercontent.com/87245086/213883212-ab28f08a-faa3-4bc3-bb09-571fd0782b6b.jpg)
+
+<br>
+
+![Eva_Capture859283201](https://user-images.githubusercontent.com/87245086/213883240-e690df51-5aef-4872-bf2f-76df084fed26.jpg)
+
+<br>
+
+![Eva_Capture292501729](https://user-images.githubusercontent.com/87245086/213883253-db2d373d-3a67-41b6-90f1-2c70af91447d.jpg)
+
+<br>
+
+![Eva_Capture1814050101](https://user-images.githubusercontent.com/87245086/213883285-4daa6ce3-4f45-4f1f-8db0-a35560290032.jpg)
+
+<br>
+
+![Eva_Capture1883879590](https://user-images.githubusercontent.com/87245086/213883288-65998eee-ecc8-412c-a827-fe1a222ea0f9.jpg)
+
+<br>
+<br>
+
+&nbsp;&nbsp; If you have issues installing pocketsphinx in this directory it may be caused by the fact that you already have a <br>
+&nbsp;&nbsp; python virtual environment in your OS environment path variables. The solution is to download pocketsphinx in your <br>
+&nbsp;&nbsp; main python environment, delete the current python environment in the Eva directory, copy the main python environment <br> 
+&nbsp;&nbsp; in the Eva's directory and uninstall the unnecessary libraries. To do this,in the copied environment by entering the: <br>  <br>
+&nbsp;&nbsp; To do this, in the copied environment enter: *[ PATH TO EVA DIRECTORY ]\python.exe -m pip uninstall unwanted_package.* <br> <br> <br> <br>
+&nbsp;&nbsp; Example: <br> <br> 
+&nbsp;&nbsp; ![image](https://user-images.githubusercontent.com/87245086/213883668-8b72d896-cf48-43ef-b8f0-7b5f365e5415.png)
+
 
 <br>
 <br>
@@ -261,7 +299,7 @@ _______________________________
 <br>
 <br>
 
-### Download the above shown sound files from the repository's main page and add them in the Debug or Release folders respectively.
+#### Download the above shown sound files from the repository's main page and add them in the Debug or Release folders respectively.
 
 <br>
 <br>
