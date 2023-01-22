@@ -159,9 +159,9 @@ ________________________________________________________________________________
 <br>
 <br>
 
-&nbsp;&nbsp; Go to the [Python official website](https://www.python.org/downloads/) and download python. Go to the folder Debug or Release folder, where<br>
-&nbsp;&nbsp; Eva executable is located and copy the main.py file and the Python virtual environment. The main.py file <br> 
-&nbsp;&nbsp; is located in the directory where the application's solution is located. 
+&nbsp;&nbsp; Go to the [Python official website](https://www.python.org/downloads/), download python and install it in the directory where the Eva executable is located. <br>
+&nbsp;&nbsp; Go to the Debug or Release folder, where Eva executable is located and copy the main.py file there.<br>
+&nbsp;&nbsp; The main.py file is located in the directory where the application's solution is located. <br> 
 
 <br>
 
@@ -173,7 +173,7 @@ ________________________________________________________________________________
 
 <br> <br><br>
 
-&nbsp;&nbsp; In the Python virtual environment where the Eva executable is located, by opening CMD or PowerShell and typing:<br> <br>
+&nbsp;&nbsp; Install PocketSphinx in the Python virtual environment where the Eva executable is located, by opening CMD or PowerShell and typing:<br> <br>
 &nbsp;&nbsp; *[ PATH TO EVA EXECUTABLE ]\python.exe -m pip install pocketsphinx* <br> <br>
 &nbsp;&nbsp; Example: <br> <br>
 &nbsp;&nbsp; ![image](https://user-images.githubusercontent.com/87245086/213883845-000dd3ba-3dce-4b3b-8b86-94836b1e1936.png)
@@ -206,11 +206,11 @@ ________________________________________________________________________________
 <br>
 <br>
 
-&nbsp;&nbsp; If you have issues installing pocketsphinx in this directory it may be caused by the fact that you already have a <br>
-&nbsp;&nbsp; python virtual environment in your OS environment path variables. The solution is to download pocketsphinx in your <br>
+&nbsp;&nbsp; If you have issues installing PocketSphinx in this directory it may be caused by the fact that you already have a <br>
+&nbsp;&nbsp; python virtual environment in your OS environment path variables. The solution is to download PocketSphinx in your <br>
 &nbsp;&nbsp; main python environment, delete the current python environment in the Eva directory, copy the main python environment <br> 
-&nbsp;&nbsp; in the Eva's directory and uninstall the unnecessary libraries. To do this,in the copied environment by entering the: <br>  <br>
-&nbsp;&nbsp; To do this, in the copied environment enter: *[ PATH TO EVA DIRECTORY ]\python.exe -m pip uninstall unwanted_package.* <br> <br> <br> <br>
+&nbsp;&nbsp; in the Eva's directory and uninstall the unnecessary libraries. To do this, in the copied environment enter: <br>  <br>
+&nbsp;&nbsp; *[ PATH TO EVA DIRECTORY ]\python.exe -m pip uninstall unwanted_package.* <br> <br> <br> <br>
 &nbsp;&nbsp; Example: <br> <br> 
 &nbsp;&nbsp; ![image](https://user-images.githubusercontent.com/87245086/213883668-8b72d896-cf48-43ef-b8f0-7b5f365e5415.png)
 
