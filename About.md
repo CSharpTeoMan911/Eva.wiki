@@ -12,12 +12,12 @@
 <br>
 <br>
 
-Eva is an A.I. assistant that has the purpose of helping individuals multi-task. Eva is using Natural Language Processing, the [Windows 10 Online Speech Recognition](https://en.wikipedia.org/wiki/Cortana_(virtual_assistant)) online speech recognition engine and the in-proc (offline) [Windows Speech Recognition](https://en.wikipedia.org/wiki/Windows_Speech_Recognition) speech recognition engine.
+Eva is an A.I. assistant that has the purpose of helping individuals multi-task. Eva is using Natural Language Processing, the [Windows 10 Online Speech Recognition](https://en.wikipedia.org/wiki/Cortana_(virtual_assistant)) online speech recognition engine and the in-proc (offline) [PocketSphinx](https://pypi.org/project/pocketsphinx/) speech recognition engine.
 
 <br>
 <br>
 
-Eva is using the in-proc speech recognition for the *wake word*, the online speech recognition for command *speech-to-text* recognition and the built in natural processing engine for *command recognition* and *command-content extraction*.
+Eva is using the in-proc speech recognition for the *wake word*, the online speech recognition for command *speech-to-text* recognition and the built in natural language understanding engine for *command-content extraction*.
 
 <br>
 <br>
@@ -117,6 +117,8 @@ In order for Eva to help users multi-task, Eva can *open and close applications*
 ## Extra Functionalities: 
 
 * Taking Screenshots
+
+* Setting a Timer
 
 <br>
 <br>
