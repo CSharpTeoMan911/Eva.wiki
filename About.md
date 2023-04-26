@@ -120,6 +120,8 @@ In order for Eva to help users multi-task, Eva can *open and close applications*
 
 * Setting a Timer
 
+* Giving prompts to ChatGPT
+
 <br>
 <br>
 <br>
