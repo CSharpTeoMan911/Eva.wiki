@@ -204,18 +204,20 @@ ________________________________________________________________________________
 
 <br>
 
-![Eva_Capture1883879590](https://user-images.githubusercontent.com/87245086/213883288-65998eee-ecc8-412c-a827-fe1a222ea0f9.jpg)
+![Eva_Capture1649980980](https://user-images.githubusercontent.com/87245086/234725795-cfa00600-cbda-4c33-8e61-068499de413d.jpg)
+
+<br>
+
+![Eva_Capture1682867536](https://user-images.githubusercontent.com/87245086/234725826-3f2f4fd3-e22e-4717-a90c-07ae24fcee5e.jpg)
 
 <br>
 <br>
 
-&nbsp;&nbsp; If you have issues installing PocketSphinx in this directory it may be caused by the fact that you already have a <br>
-&nbsp;&nbsp; python virtual environment in your OS environment path variables. The solution is to download PocketSphinx in your <br>
+&nbsp;&nbsp; If you have issues installing **Vosk** or **Pyaudio** in this directory it may be caused by the fact that you already have a <br>
+&nbsp;&nbsp; python virtual environment in your OS environment path variables. The solution is to download **Vosk** or **Pyaudio** in your <br>
 &nbsp;&nbsp; main python environment, delete the current python environment in the Eva directory, copy the main python environment <br> 
 &nbsp;&nbsp; in the Eva's directory and uninstall the unnecessary libraries. To do this, in the copied environment enter: <br>  <br>
 &nbsp;&nbsp; *[ PATH TO EVA DIRECTORY ]\python.exe -m pip uninstall unwanted_package.* <br> <br> <br> <br>
-&nbsp;&nbsp; Example: <br> <br> 
-&nbsp;&nbsp; ![image](https://user-images.githubusercontent.com/87245086/213883668-8b72d896-cf48-43ef-b8f0-7b5f365e5415.png)
 
 
 <br>
@@ -294,16 +296,9 @@ _______________________________
 ![Eva_Capture450735734](https://user-images.githubusercontent.com/87245086/203409948-7f405f87-5386-4f93-a5c8-716b2eca902c.jpg)
 ![Eva_Capture1661445705](https://user-images.githubusercontent.com/87245086/203409765-5924ea0d-2d5a-4dfd-9bfa-192864e98415.jpg)
 ![Eva_Capture666534759](https://user-images.githubusercontent.com/87245086/203409257-e7f54861-819b-467e-9558-db9e8dc39337.jpg)
-
-<br>
-<br>
-<br>
-<br>
-
-![Eva_Capture450735734](https://user-images.githubusercontent.com/87245086/203410030-363c1735-9068-4891-9777-4115de29900d.jpg)
-![Eva_Capture1153563928](https://user-images.githubusercontent.com/87245086/203409265-cf967289-dc86-4626-8e19-324be46009c1.jpg)
-![Eva_Capture1682867536](https://user-images.githubusercontent.com/87245086/234725096-d6241911-86cf-47ae-b1b0-5225f2e887e8.jpg)
-![Eva_Capture1649980980](https://user-images.githubusercontent.com/87245086/234725130-8a72bae5-e851-482c-9f11-50488e0c8769.jpg)
+![Eva_Capture1336513618](https://user-images.githubusercontent.com/87245086/234726423-2f429178-dcbd-4396-80d2-ca1e8e4235ac.jpg)
+![Eva_Capture792862475](https://user-images.githubusercontent.com/87245086/234726437-4efce922-344b-455c-8b85-06b21e38c587.jpg)
+![Eva_Capture1445286177](https://user-images.githubusercontent.com/87245086/234726447-c980e30c-2c8a-48d7-b065-7c3165ce97e9.jpg)
 
 <br>
 <br>
