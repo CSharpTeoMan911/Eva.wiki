@@ -173,10 +173,13 @@ ________________________________________________________________________________
 
 <br> <br><br>
 
-&nbsp;&nbsp; Install PocketSphinx in the Python virtual environment where the Eva executable is located, by opening CMD or PowerShell and typing:<br> <br>
-&nbsp;&nbsp; *[ PATH TO EVA EXECUTABLE ]\python.exe -m pip install pocketsphinx* <br> <br>
-&nbsp;&nbsp; Example: <br> <br>
-&nbsp;&nbsp; ![image](https://user-images.githubusercontent.com/87245086/213883845-000dd3ba-3dce-4b3b-8b86-94836b1e1936.png)
+&nbsp;&nbsp; Install **Vosk** and **Pyaudio** in the Python virtual environment where the Eva executable is located, by opening CMD or PowerShell and typing:<br> <br>
+&nbsp;&nbsp; ***[ PATH TO EVA EXECUTABLE ] \python.exe -m pip install pocketsphinx*** <br> <br>
+&nbsp;&nbsp;  Example: <br>
+
+![Pip install pyaudio](https://user-images.githubusercontent.com/87245086/234724400-ae916a9e-7fa6-4584-af70-e409be388da3.png)
+![Pip install vosk command](https://user-images.githubusercontent.com/87245086/234724431-ff231c98-8b08-4aae-93b6-44fc57a8876c.png)
+
 
 
 <br>
@@ -299,8 +302,8 @@ _______________________________
 
 ![Eva_Capture450735734](https://user-images.githubusercontent.com/87245086/203410030-363c1735-9068-4891-9777-4115de29900d.jpg)
 ![Eva_Capture1153563928](https://user-images.githubusercontent.com/87245086/203409265-cf967289-dc86-4626-8e19-324be46009c1.jpg)
-![Eva_Capture192825185](https://user-images.githubusercontent.com/87245086/203409540-f4f10909-5e51-4753-a7f2-dd99b8c67a82.jpg)
-
+![Eva_Capture1682867536](https://user-images.githubusercontent.com/87245086/234725096-d6241911-86cf-47ae-b1b0-5225f2e887e8.jpg)
+![Eva_Capture1649980980](https://user-images.githubusercontent.com/87245086/234725130-8a72bae5-e851-482c-9f11-50488e0c8769.jpg)
 
 <br>
 <br>
