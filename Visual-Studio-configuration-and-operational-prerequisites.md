@@ -234,7 +234,7 @@ Afterwards, move the ***python.exe*** executable file from the ***Scripts*** dir
 <br>
 <br>
 
-&nbsp;&nbsp; ### Installing the Vosk speech recognition engine model
+### &nbsp;&nbsp; Installing the Vosk speech recognition engine model
 
 &nbsp;&nbsp;Once the library is installed, go to the [Vosk](https://alphacephei.com/vosk/models) official website and download the ***[vosk-model-small-en-us-0.15](https://alphacephei.com/vosk/models/vosk-model-small-en-us-0.15.zip)*** speech recognition engine model and add it where the Eva &nbsp;&nbsp;executable file is located.
 
