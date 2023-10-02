@@ -137,13 +137,8 @@ _________________________________________________________________________
 <br>
 <br>
 
-&nbsp;&nbsp;Go to the [Python official website](https://www.python.org/downloads/), download python and create a virtual environment where the Eva executable is located, by entering the command: 
-
-<br>
-
+&nbsp;&nbsp;Go to the [Python official website](https://www.python.org/downloads/), download python and create a virtual environment where the Eva executable is located, by entering the command:<br>
 &nbsp;&nbsp;***python -m venv [ PATH TO EVA EXECUTABLE ]***
-
-<br>
 
 #### Example: ![Create venv](https://github.com/CSharpTeoMan911/Eva/assets/87245086/6e3a49ec-bf9a-4a49-85d1-352ff99ed5be)
 
@@ -151,8 +146,6 @@ _________________________________________________________________________
 <br>
 
 In order to ensure that pip is enabled in the virtual environment enter the command:<br>***[ PATH TO EVA EXECUTABLE ]\python.exe -m ensurepip***
-
-<br>
 
 #### Example: ![Ensure pip](https://github.com/CSharpTeoMan911/Eva/assets/87245086/0c0e1fcc-6a47-49af-89a6-020290716556) 
 
@@ -166,8 +159,8 @@ Afterwards, move the ***python.exe*** executable file from the ***Scripts*** dir
 <br>
 <br>
 
-&nbsp;&nbsp; Go to the ***Debug*** or ***Release*** folder, where ***Eva*** executable is located and copy the ***main.py*** file there.<br>
-&nbsp;&nbsp; The ***main.py*** file is located in the ***Eva 5.0*** directory, the directory where the application's solution is located. <br> 
+&nbsp;&nbsp;Go to the ***Debug*** or ***Release*** folder, where ***Eva*** executable is located and copy the ***main.py*** file there.<br>
+&nbsp;&nbsp;The ***main.py*** file is located in the ***Eva 5.0*** directory, the directory where the application's solution is located. <br> 
 
 <br>
 
@@ -177,14 +170,24 @@ Afterwards, move the ***python.exe*** executable file from the ***Scripts*** dir
 
 ![Eva_Capture1258316176](https://github.com/CSharpTeoMan911/Eva/assets/87245086/c179d4e8-f0a7-449e-a7b0-4ce0bc621bdf)
 
- 
+<br> 
+<br>
+<br>
 
-<br> <br><br>
+&nbsp;&nbsp;Install **Vosk** and **Pyaudio** in the Python virtual environment where the Eva executable is located, by opening CMD or PowerShell and typing:
 
-&nbsp;&nbsp; Install **Vosk** and **Pyaudio** in the Python virtual environment where the Eva executable is located, by opening CMD or PowerShell and typing:<br> <br>
+<br> 
+<br>
+
 &nbsp;&nbsp; ***[ PATH TO EVA EXECUTABLE ] \python.exe -m pip install vosk***<br>
-&nbsp;&nbsp; ***[ PATH TO EVA EXECUTABLE ] \python.exe -m pip install pyaudio*** <br> <br>
-&nbsp;&nbsp;  Example: <br>
+&nbsp;&nbsp; ***[ PATH TO EVA EXECUTABLE ] \python.exe -m pip install pyaudio*** 
+
+<br> 
+<br>
+
+&nbsp;&nbsp;Example: 
+
+<br>
 
 ![Pip install pyaudio](https://user-images.githubusercontent.com/87245086/234724400-ae916a9e-7fa6-4584-af70-e409be388da3.png)
 ![Pip install vosk command](https://user-images.githubusercontent.com/87245086/234724431-ff231c98-8b08-4aae-93b6-44fc57a8876c.png)
