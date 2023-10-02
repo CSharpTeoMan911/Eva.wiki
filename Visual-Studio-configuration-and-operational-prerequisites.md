@@ -174,7 +174,8 @@ ________________________________________________________________________________
 <br> <br><br>
 
 &nbsp;&nbsp; Install **Vosk** and **Pyaudio** in the Python virtual environment where the Eva executable is located, by opening CMD or PowerShell and typing:<br> <br>
-&nbsp;&nbsp; ***[ PATH TO EVA EXECUTABLE ] \python.exe -m pip install pocketsphinx*** <br> <br>
+&nbsp;&nbsp; ***[ PATH TO EVA EXECUTABLE ] \python.exe -m pip install vosk***<br>
+&nbsp;&nbsp; ***[ PATH TO EVA EXECUTABLE ] \python.exe -m pip install pyaudio*** <br> <br>
 &nbsp;&nbsp;  Example: <br>
 
 ![Pip install pyaudio](https://user-images.githubusercontent.com/87245086/234724400-ae916a9e-7fa6-4584-af70-e409be388da3.png)
