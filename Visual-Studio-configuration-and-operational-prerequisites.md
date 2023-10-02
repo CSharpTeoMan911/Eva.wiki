@@ -231,6 +231,20 @@ Afterwards, move the ***python.exe*** executable file from the ***Scripts*** dir
 &nbsp;&nbsp; in the Eva's directory and uninstall the unnecessary libraries. To do this, in the copied environment enter: <br>  <br>
 &nbsp;&nbsp; *[ PATH TO EVA DIRECTORY ]\python.exe -m pip uninstall unwanted_package.* <br> <br> <br> <br>
 
+<br>
+<br>
+
+&nbsp;&nbsp; ### Installing the Vosk speech recognition engine model
+
+&nbsp;&nbsp;Once the library is installed, go to the [Vosk](https://alphacephei.com/vosk/models) official website and download the ***[vosk-model-small-en-us-0.15](https://alphacephei.com/vosk/models/vosk-model-small-en-us-0.15.zip)*** speech recognition engine model and add it where the Eva &nbsp;&nbsp;executable file is located.
+
+<br>
+
+![Eva_Capture1311663163](https://github.com/CSharpTeoMan911/Eva/assets/87245086/19ee7e21-30f7-4f9e-9951-7798eb13377e)
+
+<br>
+
+![Eva_Capture1175456382](https://github.com/CSharpTeoMan911/Eva/assets/87245086/e693074f-5b2c-41e2-b8ba-ddc7b7fbd905)
 
 <br>
 <br>
