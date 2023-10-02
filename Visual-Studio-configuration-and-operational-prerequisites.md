@@ -159,7 +159,7 @@ ________________________________________________________________________________
 <br>
 <br>
 
-&nbsp;&nbsp; Go to the [Python official website](https://www.python.org/downloads/), download python and create a virtual environment where the Eva executable is located, by entering the command: <br>***python -m venv [ PATH TO EVA EXECUTABLE ]*** <br>
+&nbsp;&nbsp;Go to the [Python official website](https://www.python.org/downloads/), download python and create a virtual environment where the Eva executable is located, by entering the command: <br>&nbsp;&nbsp; ***python -m venv [ PATH TO EVA EXECUTABLE ]*** <br>
 &nbsp;&nbsp; 
 <br>
 Example: ![Create venv](https://github.com/CSharpTeoMan911/Eva/assets/87245086/6e3a49ec-bf9a-4a49-85d1-352ff99ed5be)
@@ -173,21 +173,25 @@ Example: ![Ensure pip](https://github.com/CSharpTeoMan911/Eva/assets/87245086/0c
 
 <br>
 
-Afterwards, move the ***python.exe*** executable file from the ***Scripts*** directory, to where the Eva.exe executable is application is located
+Afterwards, move the ***python.exe*** executable file from the ***Scripts*** directory, to where the ***Eva.exe*** executable is application is located.
+
+![Eva_Capture741208606](https://github.com/CSharpTeoMan911/Eva/assets/87245086/e1efc1fc-6ed3-42e2-bd95-c7a948d6d7cb)
 
 <br>
 <br>
 
 &nbsp;&nbsp; Go to the Debug or Release folder, where Eva executable is located and copy the main.py file there.<br>
-&nbsp;&nbsp; The main.py file is located in the directory where the application's solution is located. <br> 
+&nbsp;&nbsp; The main.py file is located in the ***Eva 5.0*** directory, the directory where the application's solution is located. <br> 
 
 <br>
 
-![Eva_Capture1992106005](https://user-images.githubusercontent.com/87245086/213883989-48107e85-bf67-45cf-9656-fd1164894cee.jpg)
+![Eva_Capture592554815](https://github.com/CSharpTeoMan911/Eva/assets/87245086/0c92c8f3-7092-4673-b8bd-4a6a4e5460d6)
 
 <br>
 
-![Eva_Capture1508626702](https://user-images.githubusercontent.com/87245086/213883991-1a7fa60c-5139-4e91-83c3-146515595737.jpg)
+![Eva_Capture1258316176](https://github.com/CSharpTeoMan911/Eva/assets/87245086/c179d4e8-f0a7-449e-a7b0-4ce0bc621bdf)
+
+ 
 
 <br> <br><br>
 
