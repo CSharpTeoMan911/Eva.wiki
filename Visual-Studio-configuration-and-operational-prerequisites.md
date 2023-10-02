@@ -14,18 +14,10 @@
 
 ## Installing and setting up the online speech recognition package
 
-<br>
-<br>
-
 #### &nbsp;&nbsp; Installing the [*Microsoft.Windows.SDK.Contracts*](https://www.nuget.org/packages/Microsoft.Windows.SDK.Contracts/10.0.25145-preview) package
-
-<br>
 <br>
 
-#### &nbsp;&nbsp; NuGet Package Manager Installation
-_____________________________________________________
-
-<br>
+#### &nbsp;&nbsp; NuGet Package Manager Installation Method
 <br>
 
 &nbsp;&nbsp; Right click on the *References* section in the *Solution Explorer* and select <br>
@@ -84,16 +76,11 @@ _____________________________________________________
 <br>
 <br>
 
-#### &nbsp;&nbsp; Visual Studio Package Manager Installation
+#### &nbsp;&nbsp; Visual Studio CLI Package Manager Installation Method
 _________________________________________________________________________
-
-<br>
 <br>
 
 &nbsp;&nbsp; Open the built-in package manager console and type the command:
-
-<br>
-<br>
 
 ##### &nbsp;&nbsp; [ &nbsp; COMMAND : &nbsp; ] &nbsp;&nbsp;&nbsp; Install-Package Microsoft.Windows.SDK.Contracts -Version 10.0.25145-preview   
 
@@ -133,21 +120,12 @@ _________________________________________________________________________
 <br>
 <br>
 <br>
-<br>
-<br>
 
-#### &nbsp;&nbsp; Migrating the *Microsoft.Windows.SDK.Contracts* package from package-config to package-reference 
-____________________________________________________________________________________________________________________________
+## &nbsp;&nbsp; Migrating the *Microsoft.Windows.SDK.Contracts* package from package-config to package-reference 
 
-#### &nbsp;&nbsp; Go to this [link](https://www.thomasclaudiushuber.com/2019/04/26/calling-windows-10-apis-from-your-wpf-application/) and follow the steps
+#### &nbsp;&nbsp; Go to this [link](https://www.thomasclaudiushuber.com/2019/04/26/calling-windows-10-apis-from-your-wpf-application/) and follow the steps in order to incorporate the SDK as a library in the project.
 
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
+
 <br>
 <br>
 <br>
@@ -159,29 +137,37 @@ ________________________________________________________________________________
 <br>
 <br>
 
-&nbsp;&nbsp;Go to the [Python official website](https://www.python.org/downloads/), download python and create a virtual environment where the Eva executable is located, by entering the command: <br>&nbsp;&nbsp; ***python -m venv [ PATH TO EVA EXECUTABLE ]*** <br>
-&nbsp;&nbsp; 
-<br>
-Example: ![Create venv](https://github.com/CSharpTeoMan911/Eva/assets/87245086/6e3a49ec-bf9a-4a49-85d1-352ff99ed5be)
+&nbsp;&nbsp;Go to the [Python official website](https://www.python.org/downloads/), download python and create a virtual environment where the Eva executable is located, by entering the command: 
 
+<br>
+
+&nbsp;&nbsp;***python -m venv [ PATH TO EVA EXECUTABLE ]***
+
+<br>
+
+#### Example: ![Create venv](https://github.com/CSharpTeoMan911/Eva/assets/87245086/6e3a49ec-bf9a-4a49-85d1-352ff99ed5be)
+
+<br>
 <br>
 
 In order to ensure that pip is enabled in the virtual environment enter the command:<br>***[ PATH TO EVA EXECUTABLE ]\python.exe -m ensurepip***
-<br>
-<br>
-Example: ![Ensure pip](https://github.com/CSharpTeoMan911/Eva/assets/87245086/0c0e1fcc-6a47-49af-89a6-020290716556) 
 
 <br>
 
-Afterwards, move the ***python.exe*** executable file from the ***Scripts*** directory, to where the ***Eva.exe*** executable is application is located.
+#### Example: ![Ensure pip](https://github.com/CSharpTeoMan911/Eva/assets/87245086/0c0e1fcc-6a47-49af-89a6-020290716556) 
+
+<br>
+<br>
+
+Afterwards, move the ***python.exe*** executable file from the ***Scripts*** directory, to where the ***Eva.exe*** application executable is located.
 
 ![Eva_Capture741208606](https://github.com/CSharpTeoMan911/Eva/assets/87245086/e1efc1fc-6ed3-42e2-bd95-c7a948d6d7cb)
 
 <br>
 <br>
 
-&nbsp;&nbsp; Go to the Debug or Release folder, where Eva executable is located and copy the main.py file there.<br>
-&nbsp;&nbsp; The main.py file is located in the ***Eva 5.0*** directory, the directory where the application's solution is located. <br> 
+&nbsp;&nbsp; Go to the ***Debug*** or ***Release*** folder, where ***Eva*** executable is located and copy the ***main.py*** file there.<br>
+&nbsp;&nbsp; The ***main.py*** file is located in the ***Eva 5.0*** directory, the directory where the application's solution is located. <br> 
 
 <br>
 
@@ -246,12 +232,24 @@ Afterwards, move the ***python.exe*** executable file from the ***Scripts*** dir
 <br>
 <br>
 <br>
+
+## &nbsp;&nbsp; Adding the sound resources for the application
+_______________________________
+
+
 <br>
+
+&nbsp;&nbsp;Go to the [Releases](https://github.com/CSharpTeoMan911/Eva/releases) page and download the ***Sounds.zip*** file and move the files to the directory where the Eva.exe executable is located.
+
 <br>
+
+![Eva_Capture1098480053](https://github.com/CSharpTeoMan911/Eva/assets/87245086/57d93cd2-2603-48b1-85b6-e469dbd598f8)
+
 <br>
-<br>
-<br>
-<br>
+
+![Eva_Capture192893649](https://github.com/CSharpTeoMan911/Eva/assets/87245086/2c6235d8-e429-4935-bfc9-80fbcc7c9c47) 
+ 
+
 <br>
 <br>
 <br>
@@ -259,6 +257,8 @@ Afterwards, move the ***python.exe*** executable file from the ***Scripts*** dir
 
 
 ##  &nbsp;&nbsp; Adding installer projects to Visual Studio
+_______________________________
+
 
 <br>
 <br>
@@ -292,42 +292,6 @@ _______________________________
 <br>
 <br>
 <br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-
-
-##  &nbsp;&nbsp; Adding the sound effects to the specific build chosen
-
-<br>
-<br>
-
-![Eva_Capture2119493053](https://user-images.githubusercontent.com/87245086/203409186-20a9c713-ecea-483c-af3d-8bc2d57f9dbe.jpg)
-![Eva_Capture910722922](https://user-images.githubusercontent.com/87245086/203409201-c6dac3ae-fced-4259-a6ac-adb557bded94.jpg)
-![Eva_Capture740326901](https://user-images.githubusercontent.com/87245086/203409211-0f3f3c3a-19b8-4903-b65a-26a6ae3e8fdd.jpg)
-![Eva_Capture497670840](https://user-images.githubusercontent.com/87245086/203409218-f3505ee4-2a4d-4fc4-8c1c-a7e15928f750.jpg)
-
-<br>
-<br>
-<br>
-<br>
-
-![Eva_Capture450735734](https://user-images.githubusercontent.com/87245086/203409948-7f405f87-5386-4f93-a5c8-716b2eca902c.jpg)
-![Eva_Capture1661445705](https://user-images.githubusercontent.com/87245086/203409765-5924ea0d-2d5a-4dfd-9bfa-192864e98415.jpg)
-![Eva_Capture666534759](https://user-images.githubusercontent.com/87245086/203409257-e7f54861-819b-467e-9558-db9e8dc39337.jpg)
-![Eva_Capture1336513618](https://user-images.githubusercontent.com/87245086/234726423-2f429178-dcbd-4396-80d2-ca1e8e4235ac.jpg)
-![Eva_Capture792862475](https://user-images.githubusercontent.com/87245086/234726437-4efce922-344b-455c-8b85-06b21e38c587.jpg)
-![Eva_Capture1445286177](https://user-images.githubusercontent.com/87245086/234726447-c980e30c-2c8a-48d7-b065-7c3165ce97e9.jpg)
-
-<br>
-<br>
-
-#### Download the above shown sound files from the repository's main page and add them in the Debug or Release folders respectively.
-
 <br>
 <br>
 <br>
