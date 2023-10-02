@@ -159,7 +159,25 @@ ________________________________________________________________________________
 <br>
 <br>
 
-&nbsp;&nbsp; Go to the [Python official website](https://www.python.org/downloads/), download python and install it in the directory where the Eva executable is located. <br>
+&nbsp;&nbsp; Go to the [Python official website](https://www.python.org/downloads/), download python and create a virtual environment where the Eva executable is located, by entering the command: <br>***python -m venv [ PATH TO EVA EXECUTABLE ]*** <br>
+&nbsp;&nbsp; 
+<br>
+Example: ![Create venv](https://github.com/CSharpTeoMan911/Eva/assets/87245086/6e3a49ec-bf9a-4a49-85d1-352ff99ed5be)
+
+<br>
+
+In order to ensure that pip is enabled in the virtual environment enter the command:<br>***[ PATH TO EVA EXECUTABLE ]\python.exe -m ensurepip***
+<br>
+<br>
+Example: ![Ensure pip](https://github.com/CSharpTeoMan911/Eva/assets/87245086/0c0e1fcc-6a47-49af-89a6-020290716556) 
+
+<br>
+
+Afterwards, move the ***python.exe*** executable file from the ***Scripts*** directory, to where the Eva.exe executable is application is located
+
+<br>
+<br>
+
 &nbsp;&nbsp; Go to the Debug or Release folder, where Eva executable is located and copy the main.py file there.<br>
 &nbsp;&nbsp; The main.py file is located in the directory where the application's solution is located. <br> 
 
