@@ -139,6 +139,10 @@ _________________________________________________________________________
 
 &nbsp;&nbsp;Go to the [Python official website](https://www.python.org/downloads/), download python and create a virtual environment where the Eva executable is located, by entering the command:<br>
 &nbsp;&nbsp;***python -m venv [ PATH TO EVA EXECUTABLE ]***
+<br/>
+&nbsp;&nbsp;Alternatively, you can copy and paste the python installation contents into the directory where the Eva executable is located to create an
+<br> 
+&nbsp;&nbsp;OS independent and machine independent ***Python*** environment.
 
 #### Example: ![Create venv](https://github.com/CSharpTeoMan911/Eva/assets/87245086/6e3a49ec-bf9a-4a49-85d1-352ff99ed5be)
 
@@ -256,16 +260,59 @@ _______________________________
 
 <br>
 
-&nbsp;&nbsp;Go to the [Releases](https://github.com/CSharpTeoMan911/Eva/releases) page and download the ***Sounds.zip*** file and move the files to the directory where the Eva.exe executable is located.
+&nbsp;&nbsp;Go to the [Releases](https://github.com/CSharpTeoMan911/Eva/releases) page and download the ***Sounds.zip*** file. Extract the zip file and move the ***Sounds*** directory in the directory where the ***Eva*** executable is located.
 
 <br>
 
-![Eva_Capture1098480053](https://github.com/CSharpTeoMan911/Eva/assets/87245086/57d93cd2-2603-48b1-85b6-e469dbd598f8)
+![Eva_Capture281529047](https://github.com/CSharpTeoMan911/Eva/assets/87245086/8c1ff48a-9ec6-4e3f-91e8-668f8eb10acc)
 
 <br>
 
-![Eva_Capture192893649](https://github.com/CSharpTeoMan911/Eva/assets/87245086/2c6235d8-e429-4935-bfc9-80fbcc7c9c47) 
+![Eva_Capture335191320](https://github.com/CSharpTeoMan911/Eva/assets/87245086/01d6f52e-1128-4112-8107-86a95ab0228c)
+
+<br>
+
+![Eva_Capture970380513](https://github.com/CSharpTeoMan911/Eva/assets/87245086/80b609cb-6dbd-4915-b0a6-c0a61fa76c60)
+
+<br>
+
+![Eva_Capture1674926438](https://github.com/CSharpTeoMan911/Eva/assets/87245086/054e4c22-07a1-4e65-a322-07ef90fda114)
+
+<br>
  
+![Eva_Capture1821748297](https://github.com/CSharpTeoMan911/Eva/assets/87245086/252945f1-42f7-4625-a44f-72d84db68293)
+
+<br>
+<br>
+<br>
+
+## &nbsp;&nbsp; Adding the image resources for the application
+_______________________________
+
+
+<br>
+
+&nbsp;&nbsp;Go to the [Releases](https://github.com/CSharpTeoMan911/Eva/releases) page and download the ***Images.zip*** file. Extract the zip file and move the ***Images*** directory in the directory where the ***Eva*** executable is located.
+
+<br>
+
+![Eva_Capture447475209](https://github.com/CSharpTeoMan911/Eva/assets/87245086/192f4a05-163d-4095-a2f5-def8ff8b34ae)
+
+<br>
+
+![Eva_Capture273583526](https://github.com/CSharpTeoMan911/Eva/assets/87245086/5ccaf68d-1f1f-4ef8-ae0d-44858c9ac59d)
+
+<br>
+
+![Eva_Capture1101880893](https://github.com/CSharpTeoMan911/Eva/assets/87245086/4226f0c4-f9f5-43f9-a5a4-a45092055d41)
+
+<br>
+
+![Eva_Capture2101393811](https://github.com/CSharpTeoMan911/Eva/assets/87245086/d0e79449-b8fd-4635-bb12-d7c571bee6e8)
+
+<br>
+ 
+![Eva_Capture693063564](https://github.com/CSharpTeoMan911/Eva/assets/87245086/082ba220-5586-4b28-959b-16e60b23184d)
 
 <br>
 <br>
