@@ -137,12 +137,16 @@ _________________________________________________________________________
 <br>
 <br>
 
-&nbsp;&nbsp;Go to the [Python official website](https://www.python.org/downloads/), download python and create a virtual environment where the Eva executable is located, by entering the command:<br>
+&nbsp;&nbsp;Go to the [Python official website](https://www.python.org/downloads/), download python and create a virtual environment where the Eva 
+<br>
+&nbsp;&nbsp;executable is located, by entering the command:<br>
 &nbsp;&nbsp;***python -m venv [ PATH TO EVA EXECUTABLE ]***
 <br/>
-&nbsp;&nbsp;Alternatively, you can copy and paste the python installation contents into the directory where the Eva executable is located to create an
-<br> 
-&nbsp;&nbsp;OS independent and machine independent ***Python*** environment.
+&nbsp;&nbsp;Alternatively, you can copy and paste the python installation contents into the directory where the 
+<br>
+&nbsp;&nbsp;Eva executable is located to create an OS independent and machine independent 
+<br>
+&nbsp;&nbsp;***Python*** environment.
 
 #### Example: ![Create venv](https://github.com/CSharpTeoMan911/Eva/assets/87245086/6e3a49ec-bf9a-4a49-85d1-352ff99ed5be)
 
