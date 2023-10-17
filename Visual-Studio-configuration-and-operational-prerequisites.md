@@ -14,7 +14,7 @@
 
 ## Installing and setting up the online speech recognition package
 
-#### &nbsp;&nbsp; Installing the [*Microsoft.Windows.SDK.Contracts*](https://www.nuget.org/packages/Microsoft.Windows.SDK.Contracts/10.0.25145-preview) package
+#### Installing the [*Microsoft.Windows.SDK.Contracts*](https://www.nuget.org/packages/Microsoft.Windows.SDK.Contracts/10.0.25145-preview) package
 <br>
 
 #### &nbsp;&nbsp; NuGet Package Manager Installation Method
@@ -76,7 +76,7 @@
 <br>
 <br>
 
-#### &nbsp;&nbsp; Visual Studio CLI Package Manager Installation Method
+#### Visual Studio CLI Package Manager Installation Method
 _________________________________________________________________________
 <br>
 
