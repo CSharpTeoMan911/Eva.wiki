@@ -121,7 +121,7 @@ _________________________________________________________________________
 <br>
 <br>
 
-## &nbsp;&nbsp; Migrating the *Microsoft.Windows.SDK.Contracts* package from package-config to package-reference 
+## Migrating the *Microsoft.Windows.SDK.Contracts* package from package-config to package-reference 
 
 #### &nbsp;&nbsp; Go to this [link](https://www.thomasclaudiushuber.com/2019/04/26/calling-windows-10-apis-from-your-wpf-application/) and follow the steps in order to incorporate the SDK as a library in the project.
 
