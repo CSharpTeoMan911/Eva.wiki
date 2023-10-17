@@ -17,13 +17,7 @@
 #### Installing the [*Microsoft.Windows.SDK.Contracts*](https://www.nuget.org/packages/Microsoft.Windows.SDK.Contracts/10.0.25145-preview) package
 <br>
 
-#### &nbsp;&nbsp; NuGet Package Manager Installation Method
-<br>
-
-&nbsp;&nbsp; Right click on the *References* section in the *Solution Explorer* and select <br>
-&nbsp;&nbsp; *Manage NuGet Packages*. After the *NuGet Pakage Manager* is open, write in the <br>
-&nbsp;&nbsp; *Browse* section *Microsoft.Windows.SDK.Contracts* and select the package. After <br>
-&nbsp;&nbsp; this, click install.
+Right click on the *References* section in the *Solution Explorer* and select *Manage NuGet Packages*. After the *NuGet Pakage Manager* is open, write in the *Browse* section *Microsoft.Windows.SDK.Contracts* and select the package. After this, click install.
 
 <br>
 <br>
@@ -80,9 +74,9 @@
 _________________________________________________________________________
 <br>
 
-&nbsp;&nbsp; Open the built-in package manager console and type the command:
+Open the built-in package manager console and type the command:
 
-##### &nbsp;&nbsp; [ &nbsp; COMMAND : &nbsp; ] &nbsp;&nbsp;&nbsp; Install-Package Microsoft.Windows.SDK.Contracts -Version 10.0.25145-preview   
+##### [ &nbsp; COMMAND : &nbsp; ] &nbsp;&nbsp;&nbsp; Install-Package Microsoft.Windows.SDK.Contracts -Version 10.0.25145-preview   
 
 
 <br>
@@ -123,7 +117,7 @@ _________________________________________________________________________
 
 ## Migrating the *Microsoft.Windows.SDK.Contracts* package from package-config to package-reference 
 
-#### &nbsp;&nbsp; Go to this [link](https://www.thomasclaudiushuber.com/2019/04/26/calling-windows-10-apis-from-your-wpf-application/) and follow the steps in order to incorporate the SDK as a library in the project.
+#### Go to this [link](https://www.thomasclaudiushuber.com/2019/04/26/calling-windows-10-apis-from-your-wpf-application/) and follow the steps in order to incorporate the SDK as a library in the project.
 
 
 <br>
@@ -137,24 +131,23 @@ _________________________________________________________________________
 <br>
 <br>
 
-&nbsp;&nbsp;Go to the [Python official website](https://www.python.org/downloads/), download python and create a virtual environment where the Eva 
+Go to the [Python official website](https://www.python.org/downloads/), download python and create a virtual environment where the Eva executable is located, by entering the command:
 <br>
-&nbsp;&nbsp;executable is located, by entering the command:<br>
-&nbsp;&nbsp;***python -m venv [ PATH TO EVA EXECUTABLE ]***
+***python -m venv [ PATH TO EVA EXECUTABLE ]***
 <br/>
-&nbsp;&nbsp;Alternatively, you can copy and paste the python installation contents into the directory where the 
+<br/>
+<br/>
+Alternatively, you can copy and paste the python installation contents into the directory where the Eva executable is located to create an OS independent and machine independent ***Python*** environment.
 <br>
-&nbsp;&nbsp;Eva executable is located to create an OS independent and machine independent 
-<br>
-&nbsp;&nbsp;***Python*** environment.
-
 #### Example: ![Create venv](https://github.com/CSharpTeoMan911/Eva/assets/87245086/6e3a49ec-bf9a-4a49-85d1-352ff99ed5be)
 
 <br>
 <br>
 
-In order to ensure that pip is enabled in the virtual environment enter the command:<br>***[ PATH TO EVA EXECUTABLE ]\python.exe -m ensurepip***
-
+In order to ensure that pip is enabled in the virtual environment enter the command:
+<br>
+***[ PATH TO EVA EXECUTABLE ]\python.exe -m ensurepip***
+<br>
 #### Example: ![Ensure pip](https://github.com/CSharpTeoMan911/Eva/assets/87245086/0c0e1fcc-6a47-49af-89a6-020290716556) 
 
 <br>
@@ -167,9 +160,7 @@ Afterwards, move the ***python.exe*** executable file from the ***Scripts*** dir
 <br>
 <br>
 
-&nbsp;&nbsp;Go to the ***Debug*** or ***Release*** folder, where ***Eva*** executable is located and copy the ***main.py*** file there.<br>
-&nbsp;&nbsp;The ***main.py*** file is located in the ***Eva 5.0*** directory, the directory where the application's solution is located. <br> 
-
+Go to the ***Debug*** or ***Release*** folder, where ***Eva*** executable is located and copy the ***main.py*** file there. The ***main.py*** file is located in the ***Eva 5.0*** directory, the directory where the application's solution is located. <br> 
 <br>
 
 ![Eva_Capture592554815](https://github.com/CSharpTeoMan911/Eva/assets/87245086/0c92c8f3-7092-4673-b8bd-4a6a4e5460d6)
@@ -182,25 +173,24 @@ Afterwards, move the ***python.exe*** executable file from the ***Scripts*** dir
 <br>
 <br>
 
-&nbsp;&nbsp;Install **Vosk** and **Pyaudio** in the Python virtual environment where the Eva executable is located, by opening CMD or PowerShell and typing:
+Install **Vosk** and **Pyaudio** in the Python virtual environment where the Eva executable is located, by opening CMD or PowerShell and typing:
 
 <br> 
 <br>
 
-&nbsp;&nbsp; ***[ PATH TO EVA EXECUTABLE ] \python.exe -m pip install vosk***<br>
-&nbsp;&nbsp; ***[ PATH TO EVA EXECUTABLE ] \python.exe -m pip install pyaudio*** 
+***[ PATH TO EVA EXECUTABLE ] \python.exe -m pip install vosk***
+<br>
+***[ PATH TO EVA EXECUTABLE ] \python.exe -m pip install pyaudio*** 
 
 <br> 
 <br>
 
-&nbsp;&nbsp;Example: 
+Example: 
 
 <br>
 
 ![Pip install pyaudio](https://user-images.githubusercontent.com/87245086/234724400-ae916a9e-7fa6-4584-af70-e409be388da3.png)
 ![Pip install vosk command](https://user-images.githubusercontent.com/87245086/234724431-ff231c98-8b08-4aae-93b6-44fc57a8876c.png)
-
-
 
 <br>
 
@@ -233,18 +223,18 @@ Afterwards, move the ***python.exe*** executable file from the ***Scripts*** dir
 <br>
 <br>
 
-&nbsp;&nbsp; If you have issues installing **Vosk** or **Pyaudio** in this directory it may be caused by the fact that you already have a <br>
-&nbsp;&nbsp; python virtual environment in your OS environment path variables. The solution is to download **Vosk** or **Pyaudio** in your <br>
-&nbsp;&nbsp; main python environment, delete the current python environment in the Eva directory, copy the main python environment <br> 
-&nbsp;&nbsp; in the Eva's directory and uninstall the unnecessary libraries. To do this, in the copied environment enter: <br>  <br>
-&nbsp;&nbsp; *[ PATH TO EVA DIRECTORY ]\python.exe -m pip uninstall unwanted_package.* <br> <br> <br> <br>
+If you have issues installing **Vosk** or **Pyaudio** in this directory it may be caused by the fact that you already have a python virtual environment in your OS environment path variables. The solution is to download **Vosk** or **Pyaudio** in your main python environment, delete the current python environment in the Eva directory, copy the main python environment in the Eva's directory and uninstall the unnecessary libraries. To do this, in the copied environment enter: *[ PATH TO EVA DIRECTORY ]\python.exe -m pip uninstall unwanted_package.* 
 
+<br> 
+<br> 
+<br> 
 <br>
 <br>
+<br>
 
-### &nbsp;&nbsp; Installing the Vosk speech recognition engine model
+### Installing the Vosk speech recognition engine model
 
-&nbsp;&nbsp;Once the library is installed, go to the [Vosk](https://alphacephei.com/vosk/models) official website and download the ***[vosk-model-small-en-us-0.15](https://alphacephei.com/vosk/models/vosk-model-small-en-us-0.15.zip)*** speech recognition engine model and add it where the Eva &nbsp;&nbsp;executable file is located.
+Once the library is installed, go to the [Vosk](https://alphacephei.com/vosk/models) official website and download the ***[vosk-model-small-en-us-0.15](https://alphacephei.com/vosk/models/vosk-model-small-en-us-0.15.zip)*** speech recognition engine model and add it where the Eva executable file is located.
 
 <br>
 
@@ -264,7 +254,7 @@ _______________________________
 
 <br>
 
-&nbsp;&nbsp;Go to the [Releases](https://github.com/CSharpTeoMan911/Eva/releases) page and download the ***Sounds.zip*** file. Extract the zip file and move the ***Sounds*** directory in the directory where the ***Eva*** executable is located.
+Go to the [Releases](https://github.com/CSharpTeoMan911/Eva/releases) page and download the ***Sounds.zip*** file. Extract the zip file and move the ***Sounds*** directory in the directory where the ***Eva*** executable is located.
 
 <br>
 
@@ -296,7 +286,7 @@ _______________________________
 
 <br>
 
-&nbsp;&nbsp;Go to the [Releases](https://github.com/CSharpTeoMan911/Eva/releases) page and download the ***Images.zip*** file. Extract the zip file and move the ***Images*** directory in the directory where the ***Eva*** executable is located.
+Go to the [Releases](https://github.com/CSharpTeoMan911/Eva/releases) page and download the ***Images.zip*** file. Extract the zip file and move the ***Images*** directory in the directory where the ***Eva*** executable is located.
 
 <br>
 
@@ -331,28 +321,24 @@ _______________________________
 <br>
 <br>
 
-&nbsp;&nbsp; The Visual Studio Installer Projects extension must be installed in order to create installers that allow users to download and install the project on any computer.
-
-<br>
+The Visual Studio Installer Projects extension must be installed in order to create installers that allow users to download and install the project on any computer.
 <br>
 
- &nbsp;&nbsp; Extension Download Links
+### Extension Download Links
 ________________________________________
 
-#### &nbsp;&nbsp; [Viusal Studio 2017-2019](https://marketplace.visualstudio.com/items?itemName=VisualStudioClient.MicrosoftVisualStudio2017InstallerProjects)
+#### [Viusal Studio 2017-2019](https://marketplace.visualstudio.com/items?itemName=VisualStudioClient.MicrosoftVisualStudio2017InstallerProjects)
 
-#### &nbsp;&nbsp; [Viusal Studio 2022](https://marketplace.visualstudio.com/items?itemName=VisualStudioClient.MicrosoftVisualStudio2022InstallerProjects)
+#### [Viusal Studio 2022](https://marketplace.visualstudio.com/items?itemName=VisualStudioClient.MicrosoftVisualStudio2022InstallerProjects)
 
 
 <br>
 <br>
-<br>
-<br>
 
-&nbsp;&nbsp; Installer Projects Tutorial
+### Installer Projects Tutorial
 _______________________________
 
-#### &nbsp;&nbsp; [Viusal Studio Installer Projects Tutorial](https://youtu.be/fehVTLNQorQ)
+#### [Viusal Studio Installer Projects Tutorial](https://youtu.be/fehVTLNQorQ)
 
 
 <br>
