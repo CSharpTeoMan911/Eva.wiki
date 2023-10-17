@@ -132,7 +132,7 @@ _________________________________________________________________________
 <br>
 <br>
 
-## &nbsp;&nbsp; Adding the in-proc (offline) speech recognition library
+## Adding the in-proc (offline) speech recognition library
 
 <br>
 <br>
@@ -254,7 +254,7 @@ Afterwards, move the ***python.exe*** executable file from the ***Scripts*** dir
 <br>
 <br>
 
-## &nbsp;&nbsp; Adding the sound resources for the application
+##  Adding the sound resources for the application
 _______________________________
 
 
@@ -286,7 +286,7 @@ _______________________________
 <br>
 <br>
 
-## &nbsp;&nbsp; Adding the image resources for the application
+##  Adding the image resources for the application
 _______________________________
 
 
@@ -320,7 +320,7 @@ _______________________________
 
 
 
-##  &nbsp;&nbsp; Adding installer projects to Visual Studio
+##  Adding installer projects to Visual Studio
 _______________________________
 
 
