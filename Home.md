@@ -17,4 +17,5 @@
 ### &nbsp; &nbsp; [*1. About*](https://github.com/CSharpTeoMan911/Eva/wiki/About)
 ### &nbsp; &nbsp; [*2. Visual Studio configuration and operational prerequisites*](https://github.com/CSharpTeoMan911/Eva/wiki/Visual-Studio-configuration-and-operational-prerequisites)
 ### &nbsp; &nbsp; [*3. User instructions and troubleshooting*](https://github.com/CSharpTeoMan911/Eva/wiki/User-instructions-and-troubleshooting)
-### &nbsp; &nbsp; [*4. Donations*](https://github.com/CSharpTeoMan911/Eva/wiki/Donations)
+### &nbsp; &nbsp; [*5. Commands customisation*](https://github.com/CSharpTeoMan911/Eva/wiki/Commands-customisation)
+### &nbsp; &nbsp; [*6. Donations*](https://github.com/CSharpTeoMan911/Eva/wiki/Donations)
