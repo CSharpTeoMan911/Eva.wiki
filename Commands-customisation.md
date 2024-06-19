@@ -23,11 +23,11 @@ To add a command select the **Set commands** option from the settings menu and t
 
 <br/>
 
-![Adding command](https://github.com/CSharpTeoMan911/Eva/assets/87245086/d5020fbd-67e2-4387-bca0-84a591cab950)
+![Open apps](https://github.com/CSharpTeoMan911/Eva/assets/87245086/80c0d874-855a-4ab5-ac8d-e3c93acc13ba)
 
 <br/>
 
-Then in the command addition sub-menu add the command, the content to be executed, and select the command type. The command is the command that you give to Eva, for example, **open chrome** where **chrome** = [ COMMAND ]. The content of the command is either the path to the executable, or the website, or any process to be started associated with the command, for example if the **command** is **google** and the content is **www.google.com**, when the command **open google** is given, the process associated with the command which in this case is **www.google.com** will be started.
+Then in the command addition sub-menu add the command, the content to be executed, and select the command type. The command is the command that you give to Eva, for example, **open chrome** where **chrome** = [ COMMAND ]. The content of the command is either the path to the executable, or the website, or any process to be started associated with the command, for example if the **command** is **google** and the content is **www.google.com**, when the command **open google** is given, the process associated with the command which in this case is **www.google.com** will be started. To test the command, simply say **'Listen'** followed by the chosen command then look up the result in the textbox next to **'Test the command'** label, to see if the set command is recognised. Depending on the pronunciation and accent, the recogniser may recognise **'star coder'** as **'start coder'**, so with this feature you can tweak your commands to suit your accent and pronunciation.
 
 # Commands that close applications
 
@@ -52,11 +52,11 @@ To add a command select the **Set commands** option from the settings menu and t
 
 <br/>
 
-![Adding command](https://github.com/CSharpTeoMan911/Eva/assets/87245086/e2377cb3-6ec7-4036-8cb3-1809e016caf6)
+![Close apps](https://github.com/CSharpTeoMan911/Eva/assets/87245086/804b99ee-9b42-45ed-9913-47f2bfcd4b36)
 
 <br/>
 
-Then in the command addition sub-menu add the command and the content to be executed. The command is the command that you give to Eva, for example, **close chrome** where **chrome** = [ COMMAND ]. The content of the command is the process name, for example if the **command** is **chrome** and the content is the process name **chrome**, when the command **close chrome** is given, the process associated with the command will be terminated.
+Then in the command addition sub-menu add the command and the content to be executed. The command is the command that you give to Eva, for example, **close chrome** where **chrome** = [ COMMAND ]. The content of the command is the process name, for example if the **command** is **chrome** and the content is the process name **chrome**, when the command **close chrome** is given, the process associated with the command will be terminated. To test the command, simply say **'Listen'** followed by the chosen command then look up the result in the textbox next to **'Test the command'** label, to see if the set command is recognised. Depending on the pronunciation and accent, the recogniser may recognise **'star coder'** as **'start coder'**, so with this feature you can tweak your commands to suit your accent and pronunciation.
 
 
 
@@ -76,8 +76,8 @@ To add a command select the **Set commands** option from the settings menu and t
 
 <br/>
 
-![Adding command](https://github.com/CSharpTeoMan911/Eva/assets/87245086/259c5f00-dfb7-431e-91c9-ede63e63b484)
+![Web app](https://github.com/CSharpTeoMan911/Eva/assets/87245086/68f6da7b-c8d4-4104-90a0-d3ffb2452d59)
 
 <br/>
 
-Then in the command addition sub-menu add the command and the content to be executed. The command is the command that you give to Eva, for example, **search robots on google** where **google** = [ COMMAND ], and robots = [CONTENT]. The content of the command is the web app query, for example if the **command** is **google** and the content is the web app query **https://www.google.com/search?q=**, when the command **search robots on google** is given, the **content** that is **robots** will be searched by appending the content to the search query and navigating to the resulting URL, resulting in the format **https://www.google.com/search?q=[CONTENT]**, which in this case will result in the final URL **https://www.google.com/search?q=robots**.
+Then in the command addition sub-menu add the command and the content to be executed. The command is the command that you give to Eva, for example, **search robots on google** where **google** = [ COMMAND ], and robots = [CONTENT]. The content of the command is the web app query, for example if the **command** is **google** and the content is the web app query **https://www.google.com/search?q=**, when the command **search robots on google** is given, the **content** that is **robots** will be searched by appending the content to the search query and navigating to the resulting URL, resulting in the format **https://www.google.com/search?q=[CONTENT]**, which in this case will result in the final URL **https://www.google.com/search?q=robots**. To test the command, simply say **'Listen'** followed by the chosen command then look up the result in the textbox next to **'Test the command'** label, to see if the set command is recognised. Depending on the pronunciation and accent, the recogniser may recognise **'star coder'** as **'start coder'**, so with this feature you can tweak your commands to suit your accent and pronunciation.
