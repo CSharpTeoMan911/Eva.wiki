@@ -12,7 +12,7 @@ The commands that open applications are further sub-divided into 3 categories, a
 
 * **CMD** is the processes category which contains commands that are literal command prompt commands. For example, the command **start "" chrome** will start the Chrome browser.
 
-* **URI** is the processes category which contains commands that are calling specific functions of the Windows 10/11 API. For example the **ms-settings:privacy-feedback** URI will open the settings menu at the Diagnostic and Feedback page using the Windows 10/11 API using its URI Schema. For more details the Windows 10/11 API URI Schema visit https://learn.microsoft.com/en-us/windows/uwp/app-resources/uri-schemes and https://learn.microsoft.com/en-us/windows/uwp/launch-resume/launch-settings-app.
+* **URI** is the processes category which contains commands that are calling specific functions of the Windows 10/11 API. For example the **ms-settings:privacy-feedback** URI will open the settings menu at the Diagnostic and Feedback page using the Windows 10/11 API URI Schema. For more details the Windows 10/11 API URI Schema visit https://learn.microsoft.com/en-us/windows/uwp/app-resources/uri-schemes and https://learn.microsoft.com/en-us/windows/uwp/launch-resume/launch-settings-app.
 
 ## Adding commands that open applications
 ![Command add](https://github.com/CSharpTeoMan911/Eva/assets/87245086/0d2fdbef-5f89-41b7-bc3a-c5fce3a14383)
