@@ -137,8 +137,6 @@ Go to the [Python official website](https://www.python.org/downloads/), download
 <br/>
 <br/>
 <br/>
-Alternatively, you can copy and paste the python installation contents into the directory where the Eva executable is located to create an OS independent and machine independent ***Python*** environment.
-<br>
 #### Example: ![Create venv](https://github.com/CSharpTeoMan911/Eva/assets/87245086/6e3a49ec-bf9a-4a49-85d1-352ff99ed5be)
 
 <br>
@@ -171,9 +169,13 @@ Go to the ***Debug*** or ***Release*** folder, where ***Eva*** executable is loc
 
 <br> 
 <br>
+
+Alternatively, you can create an embeddable python installation and move all the files of the embeddable python installation into the directory where the Eva executable is located to create an OS independent and machine independent ***Python*** environment. Visit this [link](https://www.youtube.com/watch?v=xiwdz2LAtGc) for a detailed tutorial about how a python embeddable installation must be created.
+
+<br>
 <br>
 
-Install **Vosk** and **Pyaudio** in the Python virtual environment where the Eva executable is located, by opening CMD or PowerShell and typing:
+Install **Vosk** and **Pyaudio** in the Python virtual environment / embeddable installation environment where the Eva executable is located, by opening CMD or PowerShell and typing:
 
 <br> 
 <br>
@@ -220,10 +222,6 @@ Example:
 
 ![Eva_Capture1682867536](https://user-images.githubusercontent.com/87245086/234725826-3f2f4fd3-e22e-4717-a90c-07ae24fcee5e.jpg)
 
-<br>
-<br>
-
-If you have issues installing **Vosk** or **Pyaudio** in this directory it may be caused by the fact that you already have a python virtual environment in your OS environment path variables. The solution is to download **Vosk** or **Pyaudio** in your main python environment, delete the current python environment in the Eva directory, copy the main python environment in the Eva's directory and uninstall the unnecessary libraries. To do this, in the copied environment enter: *[ PATH TO EVA DIRECTORY ]\python.exe -m pip uninstall unwanted_package.* 
 
 <br> 
 <br> 
@@ -234,17 +232,52 @@ If you have issues installing **Vosk** or **Pyaudio** in this directory it may b
 
 ### Installing the Vosk speech recognition engine model
 
-Once the library is installed, go to the [Vosk](https://alphacephei.com/vosk/models) official website and download the ***[vosk-model-small-en-us-0.15](https://alphacephei.com/vosk/models/vosk-model-small-en-us-0.15.zip)*** speech recognition engine model and add it where the Eva executable file is located.
+Once the library is installed, go to the [Kaldi active grammar](https://github.com/daanzu/kaldi-active-grammar/blob/master/docs/models.md) official GitHub repository and download the ***vosk-model-en-us-daanzu-20200328-lgraph*** speech recognition engine model and add it where the Eva executable file is located.
 
 <br>
 
-![Eva_Capture1311663163](https://github.com/CSharpTeoMan911/Eva/assets/87245086/19ee7e21-30f7-4f9e-9951-7798eb13377e)
+![Eva_Capture451579140](https://github.com/CSharpTeoMan911/Eva/assets/87245086/04dd3417-bdeb-4574-a60f-758de7fb5fc0)
 
 <br>
 
-![Eva_Capture1175456382](https://github.com/CSharpTeoMan911/Eva/assets/87245086/e693074f-5b2c-41e2-b8ba-ddc7b7fbd905)
+![Eva_Capture1230834281](https://github.com/CSharpTeoMan911/Eva/assets/87245086/cb62fa1f-d8e3-4a1c-a3c9-9c9edb8ac736)
 
 <br>
+
+Afterwards, download the configuration files **mfcc.conf** and **model.conf** from the Releases page on the Eva repository.
+
+<br>
+<br>
+
+![Eva_Capture560401982](https://github.com/CSharpTeoMan911/Eva/assets/87245086/007b442a-f538-47b8-90e8-51b00468e276)
+
+<br>
+<br>
+
+![Eva_Capture387719035](https://github.com/CSharpTeoMan911/Eva/assets/87245086/26f50947-b62e-4106-b1c9-f80f3cea9f31)
+
+<br>
+<br>
+
+Then replace the **mfcc.conf** and **model.conf** files from the speech recognition model folder with the ones downloaded from the **Release** page.
+
+<br>
+<br>
+
+![Eva_Capture695964151](https://github.com/CSharpTeoMan911/Eva/assets/87245086/d79281f2-ea8c-4f04-86fc-8f5bd2be3283)
+
+<br>
+<br>
+
+![Eva_Capture1551474641](https://github.com/CSharpTeoMan911/Eva/assets/87245086/13039c64-eebf-4b71-96ff-e65a54f7459a)
+
+
+<br>
+<br>
+
+![Eva_Capture583740975](https://github.com/CSharpTeoMan911/Eva/assets/87245086/23bf31c3-ec38-44dd-902b-19f47d55b2ee)
+
+
 <br>
 <br>
 
@@ -317,11 +350,10 @@ Go to the [Releases](https://github.com/CSharpTeoMan911/Eva/releases) page and d
 ##  Adding installer projects to Visual Studio
 _______________________________
 
-
-<br>
-<br>
-
 The Visual Studio Installer Projects extension must be installed in order to create installers that allow users to download and install the project on any computer.
+
+<br>
+<br>
 <br>
 
 ### Extension Download Links
@@ -331,7 +363,7 @@ ________________________________________
 
 #### [Viusal Studio 2022](https://marketplace.visualstudio.com/items?itemName=VisualStudioClient.MicrosoftVisualStudio2022InstallerProjects)
 
-
+<br>
 <br>
 <br>
 
