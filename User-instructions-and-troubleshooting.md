@@ -11,7 +11,7 @@
 
 &nbsp; &nbsp; After you have downloaded the installer, open it. A blue window will appear that is saying that, <br>
 &nbsp; &nbsp; Windows Defender SmartScreen prevented opening an unrecognised app in order to protect the PC. <br>
-&nbsp; &nbsp; This happens because the installer and the application does not have any licenses. After the <br>
+&nbsp; &nbsp; This happens because the installer and the application do not have any licenses. After the <br>
 &nbsp; &nbsp; aforementioned window appears, press the *More info* button, and then press the *Run anyway* button <br>
 &nbsp; &nbsp; in order to proceed with the installation of the application. 
 
