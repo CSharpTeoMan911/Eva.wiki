@@ -131,7 +131,7 @@ Open the built-in package manager console and type the command:
 <br>
 <br>
 
-Go to the [Python official website](https://www.python.org/downloads/), download python and create a virtual environment where the Eva executable is located, by entering the command:
+Go to the [Python official website](https://www.python.org/downloads/release/python-31011/), download **Python 3.10** and create a virtual environment where the Eva executable is located, by entering the command:
 <br>
 ***python -m venv [ PATH TO EVA EXECUTABLE ]***
 <br/>
@@ -170,12 +170,12 @@ Go to the ***Debug*** or ***Release*** folder, where ***Eva*** executable is loc
 <br> 
 <br>
 
-Alternatively, you can create an embeddable python installation and move all the files of the embeddable python installation into the directory where the Eva executable is located to create an OS independent and machine independent ***Python*** environment. Visit this [link](https://www.youtube.com/watch?v=xiwdz2LAtGc) for a detailed tutorial about how a python embeddable installation must be created.
+Alternatively, you can download an embeddable **Python** installation from this [link](https://www.python.org/downloads/release/python-31011/), and move all the files of the embeddable **Python 3.10** installation into the directory where the Eva executable is located after the embeddable download was configured, in order to create an OS independent and machine independent ***Python*** environment. Visit this [link](https://www.youtube.com/watch?v=xiwdz2LAtGc) for a detailed tutorial about how a **Python** embeddable installation must be created.
 
 <br>
 <br>
 
-Install **Vosk** and **Pyaudio** in the Python virtual environment / embeddable installation environment where the Eva executable is located, by opening CMD or PowerShell and typing:
+Install **Vosk** and **Pyaudio** in the **Python** virtual environment / embeddable installation environment where the Eva executable is located, by opening CMD or PowerShell and typing:
 
 <br> 
 <br>
