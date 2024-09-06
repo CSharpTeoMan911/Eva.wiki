@@ -44,7 +44,8 @@ The commands that close applications are using the process name of an executable
 ![Eva_Capture1435233563](https://github.com/CSharpTeoMan911/Eva/assets/87245086/5daadb2a-ce2d-4271-896c-c41600d8aa4d)
 
 ## Adding commands that close applications
-![Command add](https://github.com/CSharpTeoMan911/Eva/assets/87245086/0d2fdbef-5f89-41b7-bc3a-c5fce3a14383)
+
+![Close apps](https://github.com/user-attachments/assets/0afcae88-c454-4e0d-8b91-3d24a700e929)
 
 <br/>
 
@@ -68,7 +69,9 @@ The commands that search content on web applications are using the URL query for
 To extract the portion of the URL necessary for web search we must look for the keyword **ebay**, which can be found in this portion of the URL https://www.google.com/search?q=ebay, resulting in the fact that to search content on Google, the necessary URL query is https://www.google.com/search?q=, because https://www.google.com/search?q=[CONTENT] will search the specified [CONTENT] on Google.
 
 ## Adding commands that search content on web applications
-![Command add](https://github.com/CSharpTeoMan911/Eva/assets/87245086/0d2fdbef-5f89-41b7-bc3a-c5fce3a14383)
+
+
+![Search on Web Apps](https://github.com/user-attachments/assets/3054e78b-97e9-4455-a0b4-6c1a41626ece)
 
 <br/>
 
