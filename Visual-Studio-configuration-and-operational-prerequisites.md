@@ -232,15 +232,15 @@ Example:
 
 ### Installing the Vosk speech recognition engine model
 
-Once the library is installed, go to the [Kaldi active grammar](https://github.com/daanzu/kaldi-active-grammar/blob/master/docs/models.md) official GitHub repository and download the ***vosk-model-en-us-daanzu-20200328-lgraph*** speech recognition engine model and add it where the Eva executable file is located.
+Once the library is installed, go to the [Acephei](https://alphacephei.com/vosk/models) official models repository and download the ***vosk-model-en-us-daanzu-20200905*** speech recognition engine model and create two copies, named **model 1** and **model 2**. Afterwards add them inside the directory where the Eva executable file is located.
 
 <br>
 
-![Eva_Capture451579140](https://github.com/CSharpTeoMan911/Eva/assets/87245086/04dd3417-bdeb-4574-a60f-758de7fb5fc0)
+![Eva_Capture1786202528](https://github.com/user-attachments/assets/dd2876d0-0e29-42e2-b747-fc9dfb422b57)
 
 <br>
 
-![Eva_Capture1230834281](https://github.com/CSharpTeoMan911/Eva/assets/87245086/cb62fa1f-d8e3-4a1c-a3c9-9c9edb8ac736)
+![Eva_Capture956076633](https://github.com/user-attachments/assets/d1ae3935-1de0-46d4-a53d-df7780ac8cfc)
 
 <br>
 
@@ -249,7 +249,7 @@ Afterwards, download the configuration files **mfcc.conf** and **model.conf** fr
 <br>
 <br>
 
-![Eva_Capture560401982](https://github.com/CSharpTeoMan911/Eva/assets/87245086/007b442a-f538-47b8-90e8-51b00468e276)
+![Eva 1](https://github.com/user-attachments/assets/9e798f85-7f56-4c05-a66f-c546edfe35db)
 
 <br>
 <br>
