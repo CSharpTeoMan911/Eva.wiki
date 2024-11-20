@@ -135,7 +135,7 @@ Go to the **Eva Releases** page and download the **python 3.12** zip file.
 
 ![Eva_Capture2104888635](https://github.com/user-attachments/assets/31b0f0b8-729a-479a-bf0e-bfa6fe64747d)
 
-Afterwards, decompress the directory and move/copy the contents of the directory in the directory where the Eva executable is located.
+Afterwards, decompress the directory and move/copy the contents of the directory in the directory where the Eva executable is located (Debug folder / Release folder).
 
 ![Eva 1](https://github.com/user-attachments/assets/72e92c53-2183-4a40-a257-a7aff7df16dd)
 
@@ -149,7 +149,7 @@ Afterwards, decompress the directory and move/copy the contents of the directory
 
 ### Installing the Vosk speech recognition engine model
 
-Once the library is installed, go to the [Acephei](https://alphacephei.com/vosk/models) official models repository and download the ***vosk-model-en-us-daanzu-20200905*** speech recognition engine model and create two copies, named **model 1** and **model 2**. Afterwards add them inside the directory where the Eva executable file is located.
+Once the library is installed, go to the [Acephei](https://alphacephei.com/vosk/models) official models repository and download the ***vosk-model-en-us-daanzu-20200905*** speech recognition engine model and create two copies, named **model 1** and **model 2**. Afterwards add them inside the directory where the Eva executable file is located (Debug folder / Release folder).
 
 <br>
 
@@ -198,7 +198,7 @@ Then replace the **mfcc.conf** and **model.conf** files from the speech recognit
 <br>
 <br>
 
-Afterwards, download the **main.py** file from the Releases page on the Eva repository, and move it inside the directory where the Eva executable is located.
+Afterwards, download the **main.py** file from the Releases page on the Eva repository, and move it inside the directory where the Eva executable is located (Debug folder / Release folder).
 
 <br>
 <br>
@@ -221,7 +221,7 @@ _______________________________
 
 <br>
 
-Go to the [Releases](https://github.com/CSharpTeoMan911/Eva/releases) page and download the ***Sounds.zip*** file. Extract the zip file and move the ***Sounds*** directory in the directory where the ***Eva*** executable is located.
+Go to the [Releases](https://github.com/CSharpTeoMan911/Eva/releases) page and download the ***Sounds.zip*** file. Extract the zip file and move the ***Sounds*** directory in the directory where the ***Eva*** executable is located (Debug folder / Release folder).
 
 <br>
 
