@@ -157,16 +157,11 @@ Once the library is installed, go to the [Acephei](https://alphacephei.com/vosk/
 
 <br>
 
-![Eva_Capture956076633](https://github.com/user-attachments/assets/d1ae3935-1de0-46d4-a53d-df7780ac8cfc)
+![Eva 1](https://github.com/user-attachments/assets/9e798f85-7f56-4c05-a66f-c546edfe35db)
 
 <br>
 
 Afterwards, download the configuration files **mfcc.conf** and **model.conf** from the Releases page on the Eva repository.
-
-<br>
-<br>
-
-![Eva 1](https://github.com/user-attachments/assets/9e798f85-7f56-4c05-a66f-c546edfe35db)
 
 <br>
 <br>
@@ -181,7 +176,7 @@ Then replace the **mfcc.conf** and **model.conf** files from the speech recognit
 <br>
 <br>
 
-![Eva_Capture695964151](https://github.com/CSharpTeoMan911/Eva/assets/87245086/d79281f2-ea8c-4f04-86fc-8f5bd2be3283)
+![Eva 1](https://github.com/user-attachments/assets/9e798f85-7f56-4c05-a66f-c546edfe35db)
 
 <br>
 <br>
