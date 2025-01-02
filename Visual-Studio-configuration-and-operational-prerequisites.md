@@ -173,7 +173,7 @@ Afterwards, download the **main.py** file from the Releases page on the Eva repo
 <br>
 <br>
 
-![Eva_Capture2000817558](https://github.com/user-attachments/assets/5607ebdb-2f62-44ff-9126-293eeb245b84)
+![Eva_Capture2104093039](https://github.com/user-attachments/assets/a228b343-032d-4ced-84e0-f4db53d10e98)
 
 <br>
 <br>
