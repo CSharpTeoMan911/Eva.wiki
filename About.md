@@ -124,16 +124,13 @@ In order for Eva to help users multi-task, Eva can *open and close applications*
 <br>
 
 
-# &nbsp; [ ! ! ! NOTE ! ! ! ]
+### &nbsp; [ ! ! ! NOTE ! ! ! ]
 
-<br>
-<br>
 
 * This application is working only on *Windows 10 / Windows 11*.
 
 * Searching content on web-applications or opening web-applications will be done using the *default web-browser* on your computer.
 
-* This project is open source. Do not try to modify the application on your own computer in order to make <br> it close **file-explorer**. The previously mentioned warnings were made because file-explorer is part of the <br> Windows 10 / 11 operating. The aforementioned fact means that by closing file-explorer, you are closing <br> the *file-system's I/O (input/output) system.* If file-explorer is closed one or multiple times, the operating system <br> can crash.
 
 
 
