@@ -149,19 +149,19 @@ Afterwards, decompress the directory and move/copy the contents of the directory
 
 ### Installing the Vosk speech recognition engine model
 
-Once the library is installed, go to the [Acephei](https://alphacephei.com/vosk/models) official models repository and download the ***vosk-model-en-us-daanzu-20200905*** speech recognition engine model and create two copies, named **model 1** and **model 2**. Afterwards add them inside the directory where the Eva executable file is located (Debug folder / Release folder).
+Once the library is installed, go to the [Acephei](https://alphacephei.com/vosk/models) official models repository and download the ***vosk-model-small-en-us-0.15*** speech recognition engine model and create two copies, named **model 1** and **model 2**. Afterwards add them inside the directory where the Eva executable file is located (Debug folder / Release folder). Alternatively, you can download the model from the **[Releases](https://github.com/CSharpTeoMan911/Eva/releases)** page of the repository
 
 <br>
 
-![Eva_Capture1786202528](https://github.com/user-attachments/assets/dd2876d0-0e29-42e2-b747-fc9dfb422b57)
+![Eva_Capture2112614435](https://github.com/user-attachments/assets/8fb27b03-fd38-4328-90a2-d4163eb302f8)
+
+<br>
+
+![Eva_Capture1652529852](https://github.com/user-attachments/assets/63016778-8e25-4ca0-9f51-5856a2e0f80c)
 
 <br>
 
 ![Eva 1](https://github.com/user-attachments/assets/9e798f85-7f56-4c05-a66f-c546edfe35db)
-
-<br>
-
-Afterwards, download the configuration files **mfcc.conf** and **model.conf** from the Releases page on the Eva repository.
 
 <br>
 <br>
