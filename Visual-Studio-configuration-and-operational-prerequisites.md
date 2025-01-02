@@ -163,35 +163,10 @@ Once the library is installed, go to the [Acephei](https://alphacephei.com/vosk/
 
 ![Eva 1](https://github.com/user-attachments/assets/9e798f85-7f56-4c05-a66f-c546edfe35db)
 
-<br>
-<br>
-
-![Eva_Capture387719035](https://github.com/CSharpTeoMan911/Eva/assets/87245086/26f50947-b62e-4106-b1c9-f80f3cea9f31)
 
 <br>
 <br>
 
-Then replace the **mfcc.conf** and **model.conf** files from the speech recognition model folder with the ones downloaded from the **Release** page.
-
-<br>
-<br>
-
-![Eva 1](https://github.com/user-attachments/assets/9e798f85-7f56-4c05-a66f-c546edfe35db)
-
-<br>
-<br>
-
-![Eva_Capture1551474641](https://github.com/CSharpTeoMan911/Eva/assets/87245086/13039c64-eebf-4b71-96ff-e65a54f7459a)
-
-
-<br>
-<br>
-
-![Eva_Capture583740975](https://github.com/CSharpTeoMan911/Eva/assets/87245086/23bf31c3-ec38-44dd-902b-19f47d55b2ee)
-
-
-<br>
-<br>
 
 Afterwards, download the **main.py** file from the Releases page on the Eva repository, and move it inside the directory where the Eva executable is located (Debug folder / Release folder).
 
