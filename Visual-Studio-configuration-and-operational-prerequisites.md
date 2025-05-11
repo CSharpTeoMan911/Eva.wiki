@@ -135,9 +135,10 @@ Go to the **Eva Releases** page and download the **python 3.12** zip file.
 
 ![Eva_Capture2104888635](https://github.com/user-attachments/assets/31b0f0b8-729a-479a-bf0e-bfa6fe64747d)
 
-Afterwards, decompress the directory and move/copy the contents of the directory in the directory where the Eva executable is located (Debug folder / Release folder).
+Afterwards, decompress the directory and copy it in the directory where the Eva executable is located **(Debug folder / Release folder)**.
 
-![Eva 1](https://github.com/user-attachments/assets/72e92c53-2183-4a40-a257-a7aff7df16dd)
+![Screenshot 2025-05-11 175934](https://github.com/user-attachments/assets/1cfda5ea-66c2-4805-a264-fbecbdfe9d19)
+
 
 
 <br> 
