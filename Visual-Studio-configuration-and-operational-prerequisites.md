@@ -162,8 +162,7 @@ Once the library is installed, go to the [Acephei](https://alphacephei.com/vosk/
 
 <br>
 
-![Eva 1](https://github.com/user-attachments/assets/9e798f85-7f56-4c05-a66f-c546edfe35db)
-
+![models](https://github.com/user-attachments/assets/db49d016-fc78-48c7-8d1e-3c42a235b2ef)
 
 <br>
 <br>
@@ -179,7 +178,8 @@ Afterwards, download the **main.py** file from the Releases page on the Eva repo
 <br>
 <br>
 
-![Eva 2](https://github.com/user-attachments/assets/fc36b582-7c3d-44ce-8de7-7d96cf3b6848)
+![main](https://github.com/user-attachments/assets/ec8e4819-a12a-428a-b7c0-a5a68a786f2c)
+
 
 <br>
 <br>
@@ -200,7 +200,8 @@ Go to the [Releases](https://github.com/CSharpTeoMan911/Eva/releases) page and d
 
 <br>
 
-![Screenshot 2024-11-20 121040](https://github.com/user-attachments/assets/ba367bad-b5f5-429b-bd73-225edee833d2)
+![Sound](https://github.com/user-attachments/assets/7c61d6cb-124d-49e6-b386-d08f281aea8a)
+
 
 <br>
 <br>
