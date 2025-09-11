@@ -17,7 +17,7 @@
 #### Installing the [*Microsoft.Windows.SDK.Contracts*](https://www.nuget.org/packages/Microsoft.Windows.SDK.Contracts/10.0.25145-preview) package
 <br>
 
-Right click on the *References* section in the *Solution Explorer* and select *Manage NuGet Packages*. After the *NuGet Pakage Manager* is open, write in the *Browse* section *Microsoft.Windows.SDK.Contracts* and select the package. After this, click install.
+Right click on the ```References``` section in the ```Solution Explorer``` and select ```Manage NuGet Packages```. After the ```NuGet Pakage Manager``` is open, write in the ```Browse``` section ```Microsoft.Windows.SDK.Contracts``` and select the package. After this, click install.
 
 <br>
 <br>
@@ -74,9 +74,7 @@ Right click on the *References* section in the *Solution Explorer* and select *M
 _________________________________________________________________________
 <br>
 
-Open the built-in package manager console and type the command:
-
-##### [ &nbsp; COMMAND : &nbsp; ] &nbsp;&nbsp;&nbsp; Install-Package Microsoft.Windows.SDK.Contracts -Version 10.0.25145-preview   
+Open the built-in package manager console and type the command: ```Install-Package Microsoft.Windows.SDK.Contracts```
 
 
 <br>
@@ -131,11 +129,11 @@ Open the built-in package manager console and type the command:
 <br>
 <br>
 
-Go to the **Eva Releases** page and download the **python 3.12** zip file. 
+Go to the [Eva Releases](https://github.com/CSharpTeoMan911/Eva/releases) page and download the ```python 3.12``` zip file. 
 
 ![Eva_Capture2104888635](https://github.com/user-attachments/assets/31b0f0b8-729a-479a-bf0e-bfa6fe64747d)
 
-Afterwards, decompress the directory and copy it in the directory where the Eva executable is located **(Debug folder / Release folder)**.
+Afterwards, decompress the directory and copy it in the directory where the Eva executable is located ```(Debug folder / Release folder)```.
 
 ![Screenshot 2025-05-11 175934](https://github.com/user-attachments/assets/1cfda5ea-66c2-4805-a264-fbecbdfe9d19)
 
@@ -150,7 +148,7 @@ Afterwards, decompress the directory and copy it in the directory where the Eva 
 
 ### Installing the Vosk speech recognition engine model
 
-Once the library is installed, go to the [Acephei](https://alphacephei.com/vosk/models) official models repository and download the ***vosk-model-small-en-us-0.15*** speech recognition engine model and create two copies, named **model 1** and **model 2**. Afterwards add them inside the directory where the Eva executable file is located (Debug folder / Release folder). Alternatively, you can download the model from the **[Releases](https://github.com/CSharpTeoMan911/Eva/releases)** page of the repository
+Once the library is installed, go to the [Acephei](https://alphacephei.com/vosk/models) official models repository and download the ```vosk-model-small-en-us-0.15``` speech recognition engine model and create two copies, named ```model 1``` and ```model 2```. Afterwards add them inside the directory where the Eva executable file is located ```(Debug folder / Release folder)```. Alternatively, you can download the model from the **[Releases](https://github.com/CSharpTeoMan911/Eva/releases)** page of the repository
 
 <br>
 
@@ -168,7 +166,7 @@ Once the library is installed, go to the [Acephei](https://alphacephei.com/vosk/
 <br>
 
 
-Afterwards, download the **main.py** file from the Releases page on the Eva repository, and move it inside the directory where the Eva executable is located (Debug folder / Release folder).
+Afterwards, download the ```main.py``` file from the Releases page on the Eva repository, and move it inside the directory where the Eva executable is located ```(Debug folder / Release folder)```.
 
 <br>
 <br>
@@ -192,7 +190,7 @@ _______________________________
 
 <br>
 
-Go to the [Releases](https://github.com/CSharpTeoMan911/Eva/releases) page and download the ***Sounds.zip*** file. Extract the zip file and move the ***Sounds*** directory in the directory where the ***Eva*** executable is located (Debug folder / Release folder).
+Go to the [Releases](https://github.com/CSharpTeoMan911/Eva/releases) page and download the ```Sounds.zip``` file. Extract the zip file and move the ```Sounds``` directory in the directory where the ***Eva*** executable is located ```(Debug folder / Release folder)```.
 
 <br>
 
@@ -211,7 +209,7 @@ Go to the [Releases](https://github.com/CSharpTeoMan911/Eva/releases) page and d
 ##  Adding installer projects to Visual Studio
 _______________________________
 
-The Visual Studio Installer Projects extension must be installed in order to create installers that allow users to download and install the project on any computer.
+The ```Visual Studio Installer Projects``` extension must be installed in order to create installers that allow users to download and install the project on any computer.
 
 <br>
 <br>
