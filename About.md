@@ -36,6 +36,8 @@ Eva can be downloaded as a standalone application from either the [Release](http
 <br/>
 
 Another alternative for running the application is for the user to compile the executable binary based on the source-code, which can be done by downloading the whole latest ```Release``` from the repository's [Release](https://github.com/CSharpTeoMan911/Eva/releases) section and setting up the project by following the [instructions](https://github.com/CSharpTeoMan911/Eva/wiki/Visual-Studio-configuration-and-operational-prerequisites).
+<br>
+<br>
 
 # Extra information
 
