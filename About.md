@@ -4,125 +4,38 @@
 <br>
 <br>
 
+<div align=center>
+  <img width=600 src="https://github.com/user-attachments/assets/b5862006-3a86-4c28-bdec-14e2e25ff841"/>
+</div>
 
-![Screenshot 2022-10-19 191751](https://user-images.githubusercontent.com/87245086/196772518-8ebf81e4-dfd2-49a9-9b5b-35989112669b.png)
-
-
-<br>
-<br>
-<br>
-
-Eva is an A.I. assistant that has the purpose of helping individuals multi-task. Eva is using Natural Language Processing, the [Windows 10 Online Speech Recognition](https://en.wikipedia.org/wiki/Cortana_(virtual_assistant)) online speech recognition engine and the in-proc (offline) [Vosk](https://alphacephei.com/vosk/) speech recognition engine.
-
-Eva is using the in-proc speech recognition for the *wake word*, the online speech recognition for command *speech-to-text* recognition and the built in natural language understanding engine for *command-content extraction*.
-
-In order for Eva to help users multi-task, Eva can *open and close applications*, and *search content on websites*.
-
-<br>
-<br>
-
-## List of desktop applications and web applications that Eva can *open*: 
-<br>
-
-* Google Chrome
-
-* Microsoft Edge
-
-* Mozilla Firefox
-
-* Microsoft Paint
-
-* File Explorer
-
-* PowerShell
-
-* Command Prompt
-
-* Opera
-
-* Gmail
-
-* Skype
-
-* Microsoft Calculator
-
-* Microsoft Notepad
-
-* [ MORE ]
 
 <br>
 <br>
 <br>
-<br>
 
-## List of desktop applications and web applications that Eva can *close*: 
-<br>
+# What is Eva?
 
-* Google Chrome
+**Eva** is an **A.I. assistant** that has the purpose of helping individuals multi-task and also to assist people with disabilities use the computer with a greater ease. **Eva** is using ```Natural Language Processing``` to perform speech recognition with the [Windows 10 Online Speech Recognition](https://en.wikipedia.org/wiki/Cortana_(virtual_assistant)) **online speech recognition engine**, and the **in-proc (offline)** [Vosk](https://alphacephei.com/vosk/) speech recognition engine.
 
-* Microsoft Edge
+Eva is using the in-proc speech recognition for *wake word* detection, the online speech recognition for command detection, and the built in ```Natural Language Understanding``` engine for *command-content extraction*.
 
-* Mozilla Firefox
+Eva can **open**, **close applications**, **search content on websites**, **send queries to ChatGPT**, **take screenshots**, **set timers**, **interact with the OS' settings menu**, as well as being able to execute custom commands created by the user.
 
-* Microsoft Paint
+# Download Eva
 
-* PowerShell
+Eva can be downloaded as a standalone application from either the [Release](https://github.com/CSharpTeoMan911/Eva/releases) section of this repository as well as from [SourceForge](https://sourceforge.net/projects/eva-ai). The item to be downloaded is a Microsoft Installer ```(.msi)``` file names ```Eva.msi```, which upon execution will install the application on the user's computer.
 
-* Command Prompt
+<br/>
 
-* Opera
+![Eva_Capture1054627192](https://github.com/user-attachments/assets/ceca03e8-6daf-455e-a052-17e96e98a053)
 
-* Skype
+<br/>
 
-* Microsoft Calculator
+![Eva_Capture235326288](https://github.com/user-attachments/assets/38f2141c-ff62-457b-94cb-0f6441d28d09)
 
-* Microsoft Notepad
+<br/>
 
-* [ MORE ]
-
-<br>
-<br>
-<br>
-<br>
-
-## List of web applications that Eva can *search content on*: 
-<br>
-
-* Google Search Engine
-
-* Google News
-
-* YouTube
-
-* Wikipedia
-
-* Netflix
-
-* E-Bay
-
-* Amazon
-
-<br>
-<br>
-<br>
-<br>
-<br>
-
-## Extra Functionalities: 
-
-* Taking Screenshots
-
-* Setting a Timer
-
-* Giving prompts to ChatGPT
-
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-
+Another alternative for running the application is for the user to compile the executable binary based on the source-code, which can be done by downloading the whole latest ```Release``` from the repository's [Release](https://github.com/CSharpTeoMan911/Eva/releases) section and setting up the project by following the [instructions](https://github.com/CSharpTeoMan911/Eva/wiki/Visual-Studio-configuration-and-operational-prerequisites).
 
 ### &nbsp; [ ! ! ! NOTE ! ! ! ]
 
