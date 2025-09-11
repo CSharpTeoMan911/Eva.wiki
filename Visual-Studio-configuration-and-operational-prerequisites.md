@@ -74,7 +74,8 @@ Right click on the ```References``` section in the ```Solution Explorer``` and s
 _________________________________________________________________________
 <br>
 
-Open the built-in package manager console and type the command: ```Install-Package Microsoft.Windows.SDK.Contracts```
+Open the built-in package manager console and type the command: 
+```Install-Package Microsoft.Windows.SDK.Contracts```
 
 
 <br>
@@ -148,7 +149,7 @@ Afterwards, decompress the directory and copy it in the directory where the Eva 
 
 ### Installing the Vosk speech recognition engine model
 
-Once the library is installed, go to the [Acephei](https://alphacephei.com/vosk/models) official models repository and download the ```vosk-model-small-en-us-0.15``` speech recognition engine model and create two copies, named ```model 1``` and ```model 2```. Afterwards add them inside the directory where the Eva executable file is located ```(Debug folder / Release folder)```. Alternatively, you can download the model from the **[Releases](https://github.com/CSharpTeoMan911/Eva/releases)** page of the repository
+Once the library is installed, go to the [Acephei](https://alphacephei.com/vosk/models) official models repository and get the ```vosk-model-small-en-us-0.15``` speech recognition engine model and create two copies, named ```model 1``` and ```model 2```. Afterwards add them inside the directory where the Eva executable file is located ```(Debug folder / Release folder)```. Alternatively, you can download the model from the **[Releases](https://github.com/CSharpTeoMan911/Eva/releases)** page of the repository
 
 <br>
 
