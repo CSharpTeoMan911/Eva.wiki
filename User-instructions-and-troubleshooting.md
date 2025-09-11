@@ -5,15 +5,11 @@
 <br>
 <br>
 
-## &nbsp; &nbsp; Application installation for end-users
+## Application installation for end-users
 
 
 
-&nbsp; &nbsp; After you have downloaded the installer, open it. A blue window will appear that is saying that, <br>
-&nbsp; &nbsp; Windows Defender SmartScreen prevented opening an unrecognised app in order to protect the PC. <br>
-&nbsp; &nbsp; This happens because the installer and the application do not have any licenses. After the <br>
-&nbsp; &nbsp; aforementioned window appears, press the *More info* button, and then press the *Run anyway* button <br>
-&nbsp; &nbsp; in order to proceed with the installation of the application. 
+After you have downloaded the installer, open it. A blue window will appear that is saying that, Windows Defender SmartScreen prevented opening an unrecognised app in order to protect the PC. This happens because the installer and the application do not have any licenses, which have to be paid. After the aforementioned window appears, press the *More info* button, and then press the *Run anyway* button in order to proceed with the installation of the application. 
 
 <br>
 
@@ -30,18 +26,17 @@
 <br>
 <br>
 
-## &nbsp; &nbsp; Application troubleshooting
+## Application troubleshooting
 
 <br>
 
-### &nbsp; &nbsp; Eva cannot hear you
+### Eva cannot hear you
 
 <br>
 
-&nbsp; &nbsp; Go and type in the search box, *Settings*. Open the settings page, and <br>
-&nbsp; &nbsp; then type in the search box within the settings page *Speech settings*. <br>
-&nbsp; &nbsp; After this, press the *Get started* button and follow the instructions. <br>
+Go and type in the search box, *Settings*. Open the settings page, and then type in the search box within the settings page *Speech settings*. After this, press the *Get started* button and follow the instructions. 
 
+<br>
 <br>
 
 ![Wiki1](https://user-images.githubusercontent.com/87245086/175116013-c7c3bd00-af9a-4aa8-b9e9-0f99e4d24d57.png)
@@ -55,6 +50,23 @@
 ![2022-06-22 (45)](https://user-images.githubusercontent.com/87245086/175115269-c969f892-49e1-4be7-8ad3-a9f1c573169c.png)
 
 <br>
+
+Another solution will be to scan ```Windows``` for any corrupted system files, which can be done by running the following commands:
+
+<br/>
+
+```
+sfc /scannow
+DISM /Online /Cleanup-Image /RestoreHealth
+```
+
+
+<div align=left>
+   <img width=650 alt="sfc scannow powershell" src="https://github.com/user-attachments/assets/766c14e2-a77b-41c4-852a-3340517b7fa2"/>
+   <img width=650 alt="DISM Health Check" src="https://github.com/user-attachments/assets/15f5320b-1fb2-4b7b-9c85-746242ea38fc"/>
+</div>
+
+
 <br>
 <br>
 <br>
