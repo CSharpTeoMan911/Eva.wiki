@@ -74,7 +74,8 @@ Right click on the ```References``` section in the ```Solution Explorer``` and s
 _________________________________________________________________________
 <br>
 
-Open the built-in package manager console and type the command: 
+Open the built-in package manager console and type the command:
+<br/>
 ```Install-Package Microsoft.Windows.SDK.Contracts```
 
 
