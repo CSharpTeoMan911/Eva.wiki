@@ -23,7 +23,7 @@ Eva can **open**, **close applications**, **search content on websites**, **send
 
 # Download Eva
 
-Eva can be downloaded as a standalone application from either the [Release](https://github.com/CSharpTeoMan911/Eva/releases) section of this repository as well as from [SourceForge](https://sourceforge.net/projects/eva-ai). The item to be downloaded is a Microsoft Installer ```(.msi)``` file names ```Eva.msi```, which upon execution will install the application on the user's computer.
+Eva can be downloaded as a standalone application from either the [Release](https://github.com/CSharpTeoMan911/Eva/releases) section of this repository as well as from [SourceForge](https://sourceforge.net/projects/eva-ai). The item to be downloaded is a Microsoft Installer ```(.msi)``` file named ```Eva.msi```, which upon execution will install the application on the user's computer.
 
 <br/>
 
@@ -37,12 +37,11 @@ Eva can be downloaded as a standalone application from either the [Release](http
 
 Another alternative for running the application is for the user to compile the executable binary based on the source-code, which can be done by downloading the whole latest ```Release``` from the repository's [Release](https://github.com/CSharpTeoMan911/Eva/releases) section and setting up the project by following the [instructions](https://github.com/CSharpTeoMan911/Eva/wiki/Visual-Studio-configuration-and-operational-prerequisites).
 
-### &nbsp; [ ! ! ! NOTE ! ! ! ]
+# Extra information
 
+* This application is working only on ```Windows``` versions from ```Windows 10``` and upwards.
 
-* This application is working only on *Windows 10 / Windows 11*.
-
-* Searching content on web-applications or opening web-applications will be done using the *default web-browser* on your computer.
+* Searching content on web-applications or opening web-applications will be done using the *default web-browser* on your computer and this will determine the speed and performance with which this operations will be executed.
 
 
 
