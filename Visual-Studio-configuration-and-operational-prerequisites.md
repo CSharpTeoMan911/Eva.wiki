@@ -52,7 +52,7 @@ Burn allows the MSI package and all required application files to be embedded in
 
 Before generating the installer:
 
-1. Install the [WiX Toolset](https://wixtoolset.org/)](https://wixtoolset.org/) on your development machine.
+1. Install the [WiX Toolset](https://wixtoolset.org/) on your development machine.
 2. Install the **WiX Toolset Visual Studio Extension** through the Visual Studio Marketplace.
 3. Ensure the WiX Toolset SDK and required extension packages are available to your development environment.
 
