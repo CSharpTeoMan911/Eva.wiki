@@ -19,7 +19,7 @@
 
 ## Adding Python Dependencies
 
-1. Navigate to the [[Eva Releases](https://github.com/CSharpTeoMan911/Eva/releases)](https://github.com/CSharpTeoMan911/Eva/releases) page.
+1. Navigate to the [Eva Releases](https://github.com/CSharpTeoMan911/Eva/releases) page.
 2. Download the `python.zip` archive.
 
    ![Eva Python dependencies download](https://github.com/user-attachments/assets/4c446146-76f0-4fe3-bb72-8dd596edad5e)
@@ -33,7 +33,7 @@
 
 ## Adding Sound Resources
 
-1. Navigate to the [[Eva Releases](https://github.com/CSharpTeoMan911/Eva/releases)](https://github.com/CSharpTeoMan911/Eva/releases) page.
+1. Navigate to the [Eva Releases](https://github.com/CSharpTeoMan911/Eva/releases) page.
 2. Download `Sounds.zip`.
 3. Extract the archive.
 4. Move the extracted `Sounds` directory into the directory containing the Eva executable (`Debug` or `Release`).
@@ -52,7 +52,7 @@ Burn allows the MSI package and all required application files to be embedded in
 
 Before generating the installer:
 
-1. Install the [[WiX Toolset](https://wixtoolset.org/)](https://wixtoolset.org/) on your development machine.
+1. Install the [WiX Toolset](https://wixtoolset.org/)](https://wixtoolset.org/) on your development machine.
 2. Install the **WiX Toolset Visual Studio Extension** through the Visual Studio Marketplace.
 3. Ensure the WiX Toolset SDK and required extension packages are available to your development environment.
 
